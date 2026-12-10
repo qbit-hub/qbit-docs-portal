@@ -1,0 +1,98 @@
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import {useLocation} from '@docusaurus/router';
+
+export type Product = 'console' | 'cli' | 'toolkit';
+export type Locale = 'fa' | 'en';
+type LocalText = readonly [en: string, fa: string];
+
+export type LandingData = {
+  title: string;
+  subtitle: string;
+  primaryCta: string;
+  githubCta: string;
+  scopeTitle: string;
+  domains: {title: string; description: string; path: string}[];
+  currentTitle: string;
+  currentDescription: string;
+  currentLink?: string;
+  principlesTitle: string;
+  principles: {title: string; description: string}[];
+};
+
+type ProductConfig = {
+  name: string;
+  home: string;
+  prefix: string;
+  start: string;
+  search: string;
+  featured: string;
+  icon: string;
+  repo: string;
+  links: {path: string; label: LocalText}[];
+};
+
+export const products: Record<Product, ProductConfig> = {
+  console: {
+    name: 'Qbit Console',
+    home: '/',
+    prefix: '',
+    start: '/guide/getting-started',
+    search: '/search',
+    featured: '/guide/remote-servers',
+    icon: '/favicon.svg',
+    repo: 'qbit-console-user-docs',
+    links: [
+      {path: '/guide/getting-started', label: ['Guide', 'راهنما']},
+      {path: '/guide/remote-servers', label: ['Remote servers', 'سرورهای ریموت']},
+      {path: '/guide/monitoring', label: ['Monitoring', 'مانیتورینگ']},
+    ],
+  },
+  cli: {
+    name: 'Qbit CLI',
+    home: '/cli/',
+    prefix: '/cli',
+    start: '/cli/guide/getting-started',
+    search: '/cli/search',
+    featured: '/cli/guide/download-install',
+    icon: '/icon.svg',
+    repo: 'qbit-cli',
+    links: [
+      {path: '/cli/guide/download-install', label: ['Installation', 'نصب']},
+      {path: '/cli/guide/getting-started', label: ['Commands', 'دستورها']},
+      {path: '/cli/guide/configuration', label: ['Configuration', 'پیکربندی']},
+    ],
+  },
+  toolkit: {
+    name: 'Qbit AI Toolkit',
+    home: '/ai-toolkit/',
+    prefix: '/ai-toolkit',
+    start: '/ai-toolkit/getting-started',
+    search: '/ai-toolkit/search',
+    featured: '/ai-toolkit/codex-ai-tooling',
+    icon: '/img/qbit-ai-toolkit-logo.svg',
+    repo: 'qbit-ai-toolkit',
+    links: [
+      {path: '/ai-toolkit/prompt-engineering', label: ['Prompt engineering', 'مهندسی پرامپت']},
+      {path: '/ai-toolkit/ai-tools', label: ['AI tools', 'ابزارهای AI']},
+      {path: '/ai-toolkit/mcp', label: ['MCP', 'MCP']},
+      {path: '/ai-toolkit/agents', label: ['Agents', 'ایجنت‌ها']},
+      {path: '/ai-toolkit/engineering', label: ['Engineering', 'مهندسی']},
+    ],
+  },
+};
+
+export function usePortal() {
+  const {siteConfig, i18n} = useDocusaurusContext();
+  const {pathname, search} = useLocation();
+  const path = '/' + pathname.slice(siteConfig.baseUrl.replace(/\/$/, '').length).replace(/^\//, '');
+  const from = path === '/search/all' ? new URLSearchParams(search).get('product') : null;
+  const product = (Object.keys(products) as Product[]).find((key) => {
+    const {prefix} = products[key];
+    return key === from || (prefix && (path === prefix || path.startsWith(prefix + '/')));
+  }) ?? 'console';
+  return {
+    product,
+    locale: i18n.currentLocale as Locale,
+    label: ([en, fa]: LocalText) => i18n.currentLocale === 'en' ? en : fa,
+  };
+}

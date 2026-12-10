@@ -1,0 +1,2395 @@
+[
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/search",
+    "target": "/search",
+    "anchors": []
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/alerts-notifications",
+    "target": "/guide/alerts-notifications",
+    "anchors": [
+      "ساخت-rule-هشدار",
+      "state-و-event-history",
+      "مقصدهای-اعلان",
+      "سابقه-delivery"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/billing",
+    "target": "/guide/billing",
+    "anchors": [
+      "پلنها",
+      "اطلاعات-workspace",
+      "قابلیتهایی-که-هنوز-فعال-نیستند"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/coming-soon",
+    "target": "/guide/coming-soon",
+    "anchors": [
+      "موارد-فعلی-preview",
+      "چرا-بعضی-صفحات-هنوز-نمایش-داده-میشوند",
+      "قابلیتهای-فعال-فعلی"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/getting-started",
+    "target": "/guide/getting-started",
+    "anchors": [
+      "پیشنیازها",
+      "ورود-به-پنل",
+      "مسیر-پیشنهادی-راهاندازی",
+      "مفاهیم-مهم",
+      "workspace",
+      "remote-server",
+      "passive-resource-snapshot"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/monitoring",
+    "target": "/guide/monitoring",
+    "anchors": [
+      "آخرین-وضعیت-منابع",
+      "تاریخچه-منابع",
+      "دریافت-متریک-تازه",
+      "تفسیر-زمانها",
+      "وقتی-دادهای-وجود-ندارد"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/remote-operations",
+    "target": "/guide/remote-operations",
+    "anchors": [
+      "پیشنیاز-agent-و-capabilityها",
+      "عملیات-تایپشده",
+      "دریافت-متریک-تازه",
+      "کانتینرهای-docker",
+      "ترمینال-سطحبالا",
+      "امنیت-و-audit-ترمینال",
+      "بعد-از-خطا-چه-چیزی-را-بررسی-کنم"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/remote-servers",
+    "target": "/guide/remote-servers",
+    "anchors": [
+      "افزودن-سرور",
+      "وضعیت-اتصال-و-enrollment",
+      "جزئیات-سرور",
+      "ویرایش-metadata",
+      "غیرفعالکردن-سرور",
+      "صفحههای-مرتبط"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/security",
+    "target": "/guide/security",
+    "anchors": [
+      "ورود-و-session",
+      "مجوزها",
+      "credentialها",
+      "چند-حساب",
+      "عملیات-تایپشده",
+      "ترمینال-privileged",
+      "عملیات-روی-سرور"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/settings",
+    "target": "/guide/settings",
+    "anchors": [
+      "زبان-و-جهت-رابط",
+      "تقویم",
+      "حالت-نمایش",
+      "مدیریت-حسابها"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/troubleshooting",
+    "target": "/guide/troubleshooting",
+    "anchors": [
+      "پنل-دوباره-درخواست-ورود-میکند",
+      "workspace-یا-سرور-دیده-نمیشود",
+      "api-در-دسترس-نیست",
+      "agent-یا-قابلیت-لازم-در-دسترس-نیست",
+      "snapshot-منابع-نمایش-داده-نمیشود",
+      "operation-روی-failed-یا-timed-out-مانده-است",
+      "کانتینر-action-در-دسترس-نیست",
+      "ترمینال-وصل-نمیشود-یا-قطع-شده-است",
+      "اعلان-ارسال-نشده-است",
+      "بعد-از-تغییر-زبان-تاریخها-مناسب-نیستند",
+      "برای-گزارش-خطا-چه-اطلاعاتی-مفید-است"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/workload-deployment",
+    "target": "/guide/workload-deployment",
+    "anchors": [
+      "پیشنیازها",
+      "۱-ساخت-ورکلود",
+      "۲-پیکربندی-مقادیر-و-secretها",
+      "دسترسی-به-registry-خصوصی",
+      "۳-پورت-domain-و-tls",
+      "۴-volume-و-محدودیت-منابع",
+      "۵-اعتبارسنجی-قبل-از-انتشار",
+      "۶-انتشار-وضعیت-و-توقف",
+      "۷-تاریخچه-log-retry-و-rollback",
+      "۸-حذف-workload",
+      "رفع-اشکال",
+      "image-pull-ناموفق-است",
+      "سرور-برای-انتشار-قابل-انتخاباستفاده-نیست",
+      "domain-یا-tls-کار-نمیکند",
+      "deployment-ناموفق-است",
+      "نکات-امنیتی"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/guide/workspaces",
+    "target": "/guide/workspaces",
+    "anchors": [
+      "انتخاب-workspace",
+      "ساخت-workspace",
+      "اعضا-و-نقشها",
+      "چند-حساب-در-یک-مرورگر"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "fa",
+    "old": "https://docs.qbit.click/",
+    "target": "/",
+    "anchors": []
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/search",
+    "target": "/en/search",
+    "anchors": []
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/alerts-notifications",
+    "target": "/en/guide/alerts-notifications",
+    "anchors": [
+      "create-a-resource-alert-rule",
+      "state-and-event-history",
+      "notification-destinations",
+      "delivery-history-and-replay"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/billing",
+    "target": "/en/guide/billing",
+    "anchors": [
+      "plans",
+      "workspace-billing-visibility",
+      "not-yet-operational"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/coming-soon",
+    "target": "/en/guide/coming-soon",
+    "anchors": [
+      "current-preview-only-areas",
+      "why-are-some-reserved-pages-visible",
+      "currently-operational-areas"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/getting-started",
+    "target": "/en/guide/getting-started",
+    "anchors": [
+      "prerequisites",
+      "sign-in",
+      "recommended-setup-flow",
+      "core-concepts",
+      "workspace",
+      "remote-server",
+      "passive-resource-snapshot"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/monitoring",
+    "target": "/en/guide/monitoring",
+    "anchors": [
+      "latest-resource-state",
+      "resource-history",
+      "collect-fresh-metrics",
+      "calendar-presentation",
+      "when-no-snapshot-is-available"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/remote-operations",
+    "target": "/en/guide/remote-operations",
+    "anchors": [
+      "prerequisite-agent-and-capabilities",
+      "typed-remote-operations",
+      "collect-fresh-metrics",
+      "docker-containers",
+      "privileged-terminal",
+      "terminal-security-and-audit",
+      "what-to-check-after-a-failure"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/remote-servers",
+    "target": "/en/guide/remote-servers",
+    "anchors": [
+      "add-a-server",
+      "connection-and-enrollment-state",
+      "server-detail",
+      "metadata-updates",
+      "disable-a-server"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/security",
+    "target": "/en/guide/security",
+    "anchors": [
+      "authentication",
+      "authorization",
+      "credentials",
+      "multiple-accounts",
+      "typed-operations",
+      "privileged-terminal",
+      "remote-server-actions"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/settings",
+    "target": "/en/guide/settings",
+    "anchors": [
+      "language-and-direction",
+      "calendar",
+      "appearance",
+      "account-sessions"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/troubleshooting",
+    "target": "/en/guide/troubleshooting",
+    "anchors": [
+      "the-console-asks-me-to-sign-in-again",
+      "i-cannot-see-a-workspace-or-server",
+      "the-qbit-api-is-unreachable",
+      "the-agent-or-required-capability-is-unavailable",
+      "no-resource-snapshot-is-shown",
+      "an-operation-is-failed-or-timed-out",
+      "a-container-action-is-unavailable",
+      "the-terminal-will-not-connect-or-disconnected",
+      "a-notification-was-not-delivered",
+      "dates-do-not-follow-the-selected-language",
+      "useful-information-for-a-support-report"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/workload-deployment",
+    "target": "/en/guide/workload-deployment",
+    "anchors": [
+      "prerequisites",
+      "1-create-the-workload",
+      "2-configure-values-and-secrets",
+      "private-registry-access",
+      "3-ports-domains-and-tls",
+      "4-volumes-and-resource-limits",
+      "5-validate-before-deployment",
+      "6-deploy-observe-and-stop",
+      "7-history-logs-retry-and-rollback",
+      "8-delete-a-workload",
+      "troubleshooting",
+      "image-pull-fails",
+      "the-server-cannot-be-used-for-deployment",
+      "domain-or-tls-does-not-work",
+      "deployment-fails",
+      "security-notes"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/guide/workspaces",
+    "target": "/en/guide/workspaces",
+    "anchors": [
+      "select-a-workspace",
+      "create-a-workspace",
+      "members-and-roles",
+      "multiple-browser-accounts"
+    ]
+  },
+  {
+    "product": "console",
+    "locale": "en",
+    "old": "https://docs.qbit.click/en/",
+    "target": "/en/",
+    "anchors": []
+  },
+  {
+    "product": "console",
+    "locale": null,
+    "old": "https://docs.qbit.click/favicon.svg",
+    "target": "/favicon.svg"
+  },
+  {
+    "product": "console",
+    "locale": null,
+    "old": "https://docs.qbit.click/en/favicon.svg",
+    "target": "/favicon.svg"
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/search",
+    "target": "/cli/search",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/configuration",
+    "target": "/cli/guide/configuration",
+    "anchors": [
+      "yaml",
+      "toml",
+      "scripts",
+      "install",
+      "شناسه-مشترک",
+      "شناسه-per-manager",
+      "متغیرهای-محیطی"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/dart",
+    "target": "/cli/guide/dart",
+    "anchors": [
+      "مقداردهی-اولیه",
+      "افزودن-package",
+      "حذف-package"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/download-install",
+    "target": "/cli/guide/download-install",
+    "anchors": [
+      "دانلود-مستقیم",
+      "windows",
+      "macos",
+      "linux",
+      "حذف-qbit"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/getting-started",
+    "target": "/cli/guide/getting-started",
+    "anchors": [
+      "بعد-از-نصب",
+      "چند-مثال-سریع",
+      "qbit-چه-چیزی-را-مدیریت-میکند"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/javascript",
+    "target": "/cli/guide/javascript",
+    "anchors": [
+      "مقداردهی-اولیه",
+      "انتخاب-package-manager",
+      "افزودن-و-حذف-package",
+      "اجرای-script"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/project-scripts",
+    "target": "/cli/guide/project-scripts",
+    "anchors": [
+      "فایلهای-پشتیبانیشده",
+      "یک-command",
+      "چند-command-پشت-سر-هم",
+      "تفاوت-با-qbit-js-run"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/python",
+    "target": "/cli/guide/python",
+    "anchors": [
+      "مقداردهی-اولیه",
+      "افزودن-dependency",
+      "حذف-dependency",
+      "مسیر-python-در-virtualenv"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/system-packages",
+    "target": "/cli/guide/system-packages",
+    "anchors": [
+      "استفاده-پایه",
+      "مشاهده-command-بدون-اجرا",
+      "نصب-non-interactive",
+      "package-managerهای-پشتیبانیشده",
+      "mappingهای-سفارشی"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/troubleshooting",
+    "target": "/cli/guide/troubleshooting",
+    "anchors": [
+      "qbit-بعد-از-نصب-پیدا-نمیشود",
+      "package-manager-سیستم-پیدا-نمیشود",
+      "javascript-manager-اشتباه-انتخاب-شده",
+      "python-پیدا-نمیشود",
+      "dart-پیدا-نمیشود",
+      "qbit-run-script-را-پیدا-نمیکند",
+      "qbit-upgrade-asset-را-پیدا-نمیکند"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/guide/upgrade",
+    "target": "/cli/guide/upgrade",
+    "anchors": [
+      "repository-سفارشی"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "fa",
+    "old": "https://cli.qbit.click/",
+    "target": "/cli/",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/search",
+    "target": "/en/cli/search",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/configuration",
+    "target": "/en/cli/guide/configuration",
+    "anchors": [
+      "yaml",
+      "toml",
+      "environment-variables"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/dart",
+    "target": "/en/cli/guide/dart",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/download-install",
+    "target": "/en/cli/guide/download-install",
+    "anchors": [
+      "direct-downloads",
+      "windows",
+      "macos",
+      "linux",
+      "uninstall"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/getting-started",
+    "target": "/en/cli/guide/getting-started",
+    "anchors": [
+      "verify-the-installation",
+      "quick-examples"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/javascript",
+    "target": "/en/cli/guide/javascript",
+    "anchors": [
+      "package-manager-selection"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/project-scripts",
+    "target": "/en/cli/guide/project-scripts",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/python",
+    "target": "/en/cli/guide/python",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/system-packages",
+    "target": "/en/cli/guide/system-packages",
+    "anchors": [
+      "supported-managers"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/troubleshooting",
+    "target": "/en/cli/guide/troubleshooting",
+    "anchors": [
+      "qbit-is-not-found-after-installation",
+      "no-system-package-manager-is-detected",
+      "the-wrong-javascript-manager-is-selected",
+      "python-is-unavailable",
+      "dart-is-unavailable",
+      "qbit-run-cannot-find-a-script",
+      "qbit-upgrade-cannot-find-a-release-asset"
+    ]
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/guide/upgrade",
+    "target": "/en/cli/guide/upgrade",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": "en",
+    "old": "https://cli.qbit.click/en/",
+    "target": "/en/cli/",
+    "anchors": []
+  },
+  {
+    "product": "cli",
+    "locale": null,
+    "old": "https://cli.qbit.click/icon.svg",
+    "target": "/icon.svg"
+  },
+  {
+    "product": "cli",
+    "locale": null,
+    "old": "https://cli.qbit.click/en/icon.svg",
+    "target": "/icon.svg"
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/search",
+    "target": "/en/ai-toolkit/search",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/",
+    "target": "/en/ai-toolkit/",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/agents",
+    "target": "/en/ai-toolkit/agents",
+    "anchors": [
+      "skills-versus-tools",
+      "what-belongs-here"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/agents/building-skills",
+    "target": "/en/ai-toolkit/agents/building-skills",
+    "anchors": [
+      "define-the-contract",
+      "keep-skills-composable",
+      "avoid-hidden-assumptions",
+      "validate-behavior"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/agents/policies",
+    "target": "/en/ai-toolkit/agents/policies",
+    "anchors": [
+      "typical-policy-concerns",
+      "skill-versus-policy",
+      "repository-placement"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/agents/ready-made-skills",
+    "target": "/en/ai-toolkit/agents/ready-made-skills",
+    "anchors": [
+      "good-candidates",
+      "what-every-published-skill-should-document",
+      "versioning"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling",
+    "target": "/en/ai-toolkit/ai-tooling",
+    "anchors": [
+      "status",
+      "ownership",
+      "documentation"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/architecture",
+    "target": "/en/ai-toolkit/ai-tooling/architecture",
+    "anchors": [
+      "ownership-and-authority",
+      "tool-boundaries"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/continuity-v2",
+    "target": "/en/ai-toolkit/ai-tooling/continuity-v2",
+    "anchors": [
+      "scope-and-authority",
+      "windows-worktree-receipt-isolation",
+      "schema-namespaces",
+      "tracked-workstreams",
+      "snapshot-mode",
+      "fail-closed-continuity-invariants",
+      "validation-ledger-and-freshness",
+      "member-lifecycle",
+      "offline-and-cross-machine-transfer",
+      "reconnect-semantics",
+      "security-boundaries",
+      "repository-policy-contract",
+      "release-and-rollout-contract",
+      "canonical-implementation-locations"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/installer-rollout",
+    "target": "/en/ai-toolkit/ai-tooling/installer-rollout",
+    "anchors": [
+      "order-and-lifecycle",
+      "legacy-and-dirty-repositories",
+      "context-and-publication",
+      "final-checklist"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/maintenance",
+    "target": "/en/ai-toolkit/ai-tooling/maintenance",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/onboarding",
+    "target": "/en/ai-toolkit/ai-tooling/onboarding",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/project-local-vs-installer",
+    "target": "/en/ai-toolkit/ai-tooling/project-local-vs-installer",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/troubleshooting",
+    "target": "/en/ai-toolkit/ai-tooling/troubleshooting",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tooling/versions",
+    "target": "/en/ai-toolkit/ai-tooling/versions",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools",
+    "target": "/en/ai-toolkit/ai-tools",
+    "anchors": [
+      "what-belongs-here",
+      "what-does-not-belong-here"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/codex-ai-tooling-installer",
+    "target": "/en/ai-toolkit/ai-tools/codex-ai-tooling-installer",
+    "anchors": [
+      "what-is-installed",
+      "supported-profiles",
+      "prerequisites",
+      "existing-and-legacy-tooling",
+      "start-with-a-plan",
+      "powershell",
+      "posix",
+      "install",
+      "powershell-1",
+      "posix-1",
+      "project-identity-and-allowed-origins",
+      "verify",
+      "doctor",
+      "update",
+      "repair",
+      "modified-installer-owned-files",
+      "uninstall",
+      "using-serena-after-installation",
+      "using-graphify",
+      "context7-and-sentry",
+      "what-the-installer-does-not-do",
+      "ownership-and-recovery-paths",
+      "recommended-automation-flow"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/codex-chatgpt-web",
+    "target": "/en/ai-toolkit/ai-tools/codex-chatgpt-web",
+    "anchors": [
+      "why-use-web-models-in-codex",
+      "how-it-works",
+      "official-project-demo",
+      "browser-only-vs-full-harness",
+      "important-pro-behavior",
+      "supported-desktop-platforms",
+      "prerequisites",
+      "install-on-windows",
+      "install-on-macos-or-linux",
+      "run-from-source",
+      "first-time-setup-connect-chatgpt-web-to-codex",
+      "using-chatgpt-web-models-in-codex",
+      "optional-enable-the-full-harness",
+      "what-full-harness-preserves",
+      "updating-or-repairing",
+      "windows",
+      "macoslinux",
+      "health-checks-and-operations",
+      "security-and-privacy",
+      "troubleshooting",
+      "chatgpt-web-models-do-not-appear-in-codex",
+      "pro-is-missing",
+      "local-tools-are-unavailable",
+      "chatgpt-pro-cannot-edit-files",
+      "browser-selectors-stop-working",
+      "faq-web-models-in-codex",
+      "can-i-use-chatgpt-web-models-directly-in-codex",
+      "can-i-use-chatgpt-pro-in-codex",
+      "do-i-need-an-openai-api-key-to-use-chatgpt-web-in-codex",
+      "does-this-replace-codex",
+      "is-this-an-official-openai-integration",
+      "source-references"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/codexpro",
+    "target": "/en/ai-toolkit/ai-tools/codexpro",
+    "anchors": [
+      "available-guides",
+      "package-manager-boundary",
+      "important-security-boundary",
+      "windows-multi-provider-launcher"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/codexpro/linux-setup",
+    "target": "/en/ai-toolkit/ai-tools/codexpro/linux-setup",
+    "anchors": [
+      "requirements",
+      "install-codexpro",
+      "initialize-a-repository",
+      "start-codexpro",
+      "local-only-operation",
+      "public-https-options",
+      "quick-cloudflare-tunnel",
+      "stable-cloudflare-hostname",
+      "ngrok",
+      "tailscale",
+      "connect-chatgpt",
+      "verify-the-installation",
+      "multiple-repositories",
+      "linux-filesystem-and-permission-guidance",
+      "shell-and-path-considerations",
+      "running-headless",
+      "update-codexpro",
+      "troubleshooting",
+      "codexpro-command-not-found",
+      "chatgpt-cannot-connect",
+      "repository-access-is-too-broad",
+      "bash-should-be-disabled",
+      "write-tools-should-not-be-advertised",
+      "acceptance-checklist",
+      "recommended-operational-rule"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/codexpro/macos-setup",
+    "target": "/en/ai-toolkit/ai-tools/codexpro/macos-setup",
+    "anchors": [
+      "requirements",
+      "install-codexpro",
+      "initialize-a-repository",
+      "start-codexpro",
+      "local-only-operation",
+      "public-https-options",
+      "quick-cloudflare-tunnel",
+      "stable-cloudflare-hostname",
+      "ngrok",
+      "tailscale",
+      "connect-chatgpt",
+      "verify-the-installation",
+      "multiple-repositories",
+      "macos-filesystem-guidance",
+      "shell-and-path-considerations",
+      "apple-silicon-and-intel-macs",
+      "running-headless",
+      "update-codexpro",
+      "troubleshooting",
+      "codexpro-command-not-found",
+      "works-in-one-terminal-but-not-another",
+      "chatgpt-cannot-connect",
+      "repository-access-is-too-broad",
+      "macos-denies-access-to-a-folder",
+      "bash-is-not-required",
+      "acceptance-checklist",
+      "recommended-operational-rule"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/codexpro/windows-setup",
+    "target": "/en/ai-toolkit/ai-tools/codexpro/windows-setup",
+    "anchors": [
+      "supported-exposure-providers",
+      "version-policy",
+      "recommended-installation",
+      "openai-only",
+      "cloudflare-only",
+      "ngrok-only",
+      "multiple-providers",
+      "common-prerequisites",
+      "provider-prerequisites",
+      "openai-secure-mcp-tunnel",
+      "cloudflare-named-tunnel",
+      "ngrok",
+      "runtime-dispatcher",
+      "chatgpt-connector-configuration",
+      "openai-secure-mcp-tunnel-1",
+      "cloudflare-and-ngrok",
+      "installed-state",
+      "security-boundaries",
+      "workspace-bash",
+      "direct-host-execution",
+      "provider-secrets",
+      "verification",
+      "uninstall",
+      "troubleshooting",
+      "openai-runtime-is-locally-healthy-but-chatgpt-is-disconnected",
+      "cloudflare-works-locally-but-not-publicly",
+      "ngrok-does-not-start",
+      "network-middleware-changes-tunnel-behavior",
+      "acceptance-checklist",
+      "documentation-rule"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/repository-owned-ai-tooling",
+    "target": "/en/ai-toolkit/ai-tools/repository-owned-ai-tooling",
+    "anchors": [
+      "1-start-from-responsibility-boundaries",
+      "2-classify-capabilities-before-implementation",
+      "3-prefer-explicit-routing",
+      "4-separate-the-portable-core-from-language-profiles",
+      "5-choose-a-runtime-ownership-model",
+      "local-and-remote-tools-are-different",
+      "6-harden-local-tooling-runtime",
+      "7-make-runtime-identity-real",
+      "8-pin-the-supply-chain",
+      "9-keep-authority-files-explicit",
+      "10-separate-bootstrap-readiness-and-doctor",
+      "bootstrap",
+      "quick-readiness",
+      "full-doctor",
+      "11-prefer-lazy-execution",
+      "12-own-state-cache-and-locks-explicitly",
+      "13-fingerprint-what-makes-cached-state-valid",
+      "14-handle-persistent-volume-masking",
+      "15-keep-mcp-stdio-clean",
+      "16-validate-the-real-protocol-path",
+      "17-test-deterministic-lifecycle-logic-separately",
+      "18-use-independent-timeout-budgets",
+      "19-scoped-architecture-analyzers-need-a-dispatcher",
+      "20-remote-connectors-need-a-different-trust-boundary",
+      "21-skills-should-encode-specialist-behavior",
+      "22-scope-guard-ai-assisted-implementation",
+      "23-validation-layers",
+      "static-validation",
+      "unit-tests",
+      "integration-tests",
+      "end-to-end-routing-tests",
+      "24-validate-leaks-and-cleanup-by-delta",
+      "25-documentation-is-part-of-the-contract",
+      "26-upgrade-process",
+      "27-troubleshooting-patterns-worth-preserving",
+      "28-what-should-remain-project-specific",
+      "29-completion-checklist",
+      "architecture",
+      "reproducibility",
+      "security",
+      "lifecycle",
+      "validation",
+      "documentation",
+      "30-design-principle",
+      "further-reading"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/reusable-assets",
+    "target": "/en/ai-toolkit/ai-tools/reusable-assets",
+    "anchors": [
+      "common-asset-types",
+      "placement-matters",
+      "reuse-without-hidden-coupling"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/ai-tools/setup-scripts",
+    "target": "/en/ai-toolkit/ai-tools/setup-scripts",
+    "anchors": [
+      "expected-characteristics",
+      "qbit-ai-toolkit-scripts"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/architecture",
+    "target": "/en/ai-toolkit/architecture",
+    "anchors": [
+      "asset-ownership",
+      "repository-boundaries",
+      "authority",
+      "compatibility-namespaces"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/asset-contract",
+    "target": "/en/ai-toolkit/asset-contract",
+    "anchors": [
+      "canonical-source",
+      "consumer-metadata",
+      "template-placeholders",
+      "integrity"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/codex-ai-tooling",
+    "target": "/en/ai-toolkit/codex-ai-tooling",
+    "anchors": [
+      "supported-hosts-and-profiles",
+      "lifecycle-operations",
+      "entrypoints",
+      "ownership-model",
+      "transaction-and-recovery-model",
+      "runtime-isolation",
+      "future-cli-boundary"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/conventions",
+    "target": "/en/ai-toolkit/conventions",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/engineering",
+    "target": "/en/ai-toolkit/engineering",
+    "anchors": [
+      "topics"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/getting-started",
+    "target": "/en/ai-toolkit/getting-started",
+    "anchors": [
+      "repository-layout",
+      "documentation-development",
+      "repository-validation",
+      "documentation-first-changes"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/mcp",
+    "target": "/en/ai-toolkit/mcp",
+    "anchors": [
+      "what-this-section-covers"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/mcp/security",
+    "target": "/en/ai-toolkit/mcp/security",
+    "anchors": [
+      "least-privilege",
+      "credentials",
+      "trust-boundaries",
+      "network-and-filesystem-access",
+      "auditability"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/mcp/using-mcp",
+    "target": "/en/ai-toolkit/mcp/using-mcp",
+    "anchors": [
+      "typical-workflow",
+      "configuration-templates",
+      "troubleshooting-order"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/overview",
+    "target": "/en/ai-toolkit/overview",
+    "anchors": [
+      "current-implemented-asset",
+      "documentation-model",
+      "documentation-domains"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering",
+    "target": "/en/ai-toolkit/prompt-engineering",
+    "anchors": [
+      "learning-path",
+      "foundations",
+      "techniques",
+      "systems-and-workflows",
+      "production-and-apis",
+      "examples-and-practice",
+      "repository-relationship",
+      "core-principle"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/api-and-model-controls",
+    "target": "/en/ai-toolkit/prompt-engineering/api-and-model-controls",
+    "anchors": [
+      "openai-api-direction",
+      "instructions-and-message-roles",
+      "structured-outputs",
+      "function-calling-and-tools",
+      "reasoning-controls",
+      "verbosity",
+      "temperature-and-top-p",
+      "top-k",
+      "output-token-limits",
+      "presence-and-frequency-penalties",
+      "pin-versions-and-run-evals",
+      "current-vs-historical-terminology"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/clarification-and-verification-loops",
+    "target": "/en/ai-toolkit/prompt-engineering/clarification-and-verification-loops",
+    "anchors": [
+      "pattern-1-clarify-before-execute",
+      "define-required-fields",
+      "define-material-ambiguity",
+      "clarification-state-machine",
+      "prompt-template-clarify-before-execute",
+      "freeze-the-task-brief",
+      "pattern-2-verify-and-repair",
+      "verification-loop",
+      "verification-order",
+      "define-pass-criteria-before-the-loop",
+      "repair-policy",
+      "stop-conditions",
+      "attempt-budget",
+      "prompt-template-bounded-repair-loop",
+      "prompt-loop-vs-runtime-loop",
+      "prompt-level-self-review",
+      "runtime-verification-loop",
+      "do-not-create-infinite-autonomous-loops",
+      "separate-implementer-and-verifier-when-independence-matters",
+      "keep-a-run-ledger",
+      "common-anti-patterns",
+      "recommended-combined-flow"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/code-prompting",
+    "target": "/en/ai-toolkit/prompt-engineering/code-prompting",
+    "anchors": [
+      "generate-code",
+      "explain-code",
+      "translate-or-migrate-code",
+      "debug-or-review-code",
+      "safe-validation"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/context-and-grounding",
+    "target": "/en/ai-toolkit/prompt-engineering/context-and-grounding",
+    "anchors": [
+      "context-window",
+      "conversation-state-in-an-api",
+      "chatgpt-memory-is-a-product-feature",
+      "tool-use",
+      "when-to-retrieve-instead-of-prompt",
+      "retrieval-augmented-generation-rag",
+      "no-answer-behavior",
+      "retrieved-content-is-untrusted",
+      "citation-discipline",
+      "context-is-a-budget"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/evaluation",
+    "target": "/en/ai-toolkit/prompt-engineering/evaluation",
+    "anchors": [
+      "define-success-before-tuning-wording",
+      "build-a-representative-eval-set",
+      "expected-outputs-vs-rubrics",
+      "test-behavior-not-exact-prose",
+      "compare-prompt-revisions-on-the-same-set",
+      "record-the-execution-context",
+      "automated-and-human-evaluation",
+      "security-evals",
+      "structured-output-evals",
+      "publish-gates",
+      "prompt-management",
+      "automatic-prompt-optimization"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/exercises",
+    "target": "/en/ai-toolkit/prompt-engineering/exercises",
+    "anchors": [
+      "1-rewrite-an-ambiguous-prompt",
+      "2-few-shot-classification",
+      "3-reasoning-without-requesting-hidden-chain-of-thought",
+      "4-debugging-prompt",
+      "5-secure-support-agent",
+      "6-rag-no-answer-behavior",
+      "7-structured-output",
+      "8-prompt-regression-test"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/fundamentals",
+    "target": "/en/ai-toolkit/prompt-engineering/fundamentals",
+    "anchors": [
+      "what-is-a-prompt",
+      "how-language-models-respond",
+      "instructions-and-data-are-different-concepts",
+      "message-roles-and-instruction-hierarchy",
+      "chatgpt-is-not-the-same-as-an-api-integration",
+      "a-useful-mental-model"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/glossary-and-references",
+    "target": "/en/ai-toolkit/prompt-engineering/glossary-and-references",
+    "anchors": [
+      "glossary",
+      "key-corrections-from-the-source-booklet",
+      "research-foundations",
+      "current-operational-references",
+      "review-date"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/multimodal-prompting",
+    "target": "/en/ai-toolkit/prompt-engineering/multimodal-prompting",
+    "anchors": [
+      "make-the-evidence-contract-explicit",
+      "modality-specific-details",
+      "evaluate-the-complete-workflow"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/patterns",
+    "target": "/en/ai-toolkit/prompt-engineering/patterns",
+    "anchors": [
+      "zero-shot-first",
+      "one-shot-prompting",
+      "few-shot-examples",
+      "role-and-perspective-framing",
+      "step-back-prompting",
+      "decompose-complex-work",
+      "critique-and-revise",
+      "structured-extraction",
+      "tool-assisted-work",
+      "grounded-answers",
+      "prompt-handoff",
+      "avoid-prompt-folklore"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/prompt-systems-and-orchestration",
+    "target": "/en/ai-toolkit/prompt-engineering/prompt-systems-and-orchestration",
+    "anchors": [
+      "core-building-blocks",
+      "workflow-or-agent-driven-flow",
+      "recommended-implementation---test---security-architecture",
+      "one-chat-or-separate-contexts",
+      "structured-handoffs",
+      "manager-vs-handoff",
+      "manager--agents-as-tools",
+      "handoff",
+      "what-belongs-in-a-skill",
+      "custom-gpts-and-custom-assistants",
+      "ui-only-workflow",
+      "programmatic-workflow",
+      "parallel-agents",
+      "independence-is-a-design-property",
+      "recommended-reusable-architecture",
+      "official-references"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/reasoning-and-agents",
+    "target": "/en/ai-toolkit/prompt-engineering/reasoning-and-agents",
+    "anchors": [
+      "chain-of-thought-historical-context",
+      "reasoning-effort",
+      "self-consistency",
+      "react",
+      "tree-of-thoughts",
+      "plan-then-execute",
+      "verification-beats-verbosity",
+      "when-to-use-multiple-agents"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/security",
+    "target": "/en/ai-toolkit/prompt-engineering/security",
+    "anchors": [
+      "prompt-injection",
+      "the-system-prompt-is-not-a-secret-boundary",
+      "treat-external-content-as-data",
+      "least-privilege-for-tools",
+      "human-approval-for-high-risk-actions",
+      "validate-model-output",
+      "rag-and-retrieval-security",
+      "memory-and-persistent-context",
+      "logging-and-observability",
+      "adversarial-evaluation"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/templates",
+    "target": "/en/ai-toolkit/prompt-engineering/templates",
+    "anchors": [
+      "teaching",
+      "summarization",
+      "comparison",
+      "debugging",
+      "customer-support-assistant",
+      "faq-assistant",
+      "rag-answer-with-citations",
+      "structured-extraction",
+      "engineering-implementation-handoff",
+      "review-prompt",
+      "template-hygiene"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/prompt-engineering/writing-prompts",
+    "target": "/en/ai-toolkit/prompt-engineering/writing-prompts",
+    "anchors": [
+      "recommended-structure",
+      "weak-vs-stronger-prompts",
+      "ambiguous-explanation",
+      "coding-task",
+      "reduce-ambiguity",
+      "right-size-the-context",
+      "separate-instructions-from-untrusted-data",
+      "reusable-templates-and-variables",
+      "prefer-positive-concrete-instructions",
+      "clarification-policy",
+      "output-format-prompt-text-vs-schema",
+      "common-failure-patterns",
+      "iterate-based-on-evidence"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/security",
+    "target": "/en/ai-toolkit/security",
+    "anchors": [
+      "baseline-rules",
+      "runtime-isolation",
+      "github-pages"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "en",
+    "old": "https://ai-toolkit.qbit.click/versioning",
+    "target": "/en/ai-toolkit/versioning",
+    "anchors": [
+      "immutable-inputs",
+      "compatibility",
+      "release-discipline"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/search",
+    "target": "/ai-toolkit/search",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/",
+    "target": "/ai-toolkit/",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/agents",
+    "target": "/ai-toolkit/agents",
+    "anchors": [
+      "skill-در-برابر-tool",
+      "چه-چیزهایی-اینجا-قرار-میگیرند"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/agents/building-skills",
+    "target": "/ai-toolkit/agents/building-skills",
+    "anchors": [
+      "قرارداد-skill-را-تعریف-کنید",
+      "skill-را-composable-نگه-دارید",
+      "از-assumption-پنهان-دوری-کنید",
+      "رفتار-را-validate-کنید"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/agents/policies",
+    "target": "/ai-toolkit/agents/policies",
+    "anchors": [
+      "موضوعات-رایج-policy",
+      "skill-در-برابر-policy",
+      "محل-نگهداری"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/agents/ready-made-skills",
+    "target": "/ai-toolkit/agents/ready-made-skills",
+    "anchors": [
+      "نمونههای-مناسب",
+      "هر-skill-آماده-چه-چیزهایی-باید-مستند-کند",
+      "versioning"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling",
+    "target": "/ai-toolkit/ai-tooling",
+    "anchors": [
+      "وضعیت",
+      "مالکیت",
+      "ادامه-مطالعه"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/architecture",
+    "target": "/ai-toolkit/ai-tooling/architecture",
+    "anchors": [
+      "مالکیت-و-authority",
+      "مرز-ابزارها",
+      "ایزولیشن-phase-2"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/continuity-v2",
+    "target": "/ai-toolkit/ai-tooling/continuity-v2",
+    "anchors": [
+      "محدوده-و-مرجعیت",
+      "namespaceهای-schema",
+      "tracked-workstream",
+      "snapshot-mode",
+      "invariantهای-fail-closed",
+      "validation-ledger-و-freshness",
+      "lifecycle-در-member-repository",
+      "انتقال-آفلاین-و-بین-ماشینها",
+      "reconnect",
+      "مرزهای-امنیتی",
+      "contract-مربوط-به-repository-policy",
+      "قرارداد-release-و-rollout",
+      "محلهای-canonical-implementation"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/installer-rollout",
+    "target": "/ai-toolkit/ai-tooling/installer-rollout",
+    "anchors": [
+      "order-and-lifecycle",
+      "legacy-and-dirty-repositories",
+      "context-and-publication",
+      "final-checklist"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/maintenance",
+    "target": "/ai-toolkit/ai-tooling/maintenance",
+    "anchors": [
+      "نگهداری-phase-2"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/onboarding",
+    "target": "/ai-toolkit/ai-tooling/onboarding",
+    "anchors": [
+      "phase-1",
+      "phase-2"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/project-local-vs-installer",
+    "target": "/ai-toolkit/ai-tooling/project-local-vs-installer",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/troubleshooting",
+    "target": "/ai-toolkit/ai-tooling/troubleshooting",
+    "anchors": [
+      "مشکلات-phase-2"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tooling/versions",
+    "target": "/ai-toolkit/ai-tooling/versions",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools",
+    "target": "/ai-toolkit/ai-tools",
+    "anchors": [
+      "چه-چیزهایی-اینجا-قرار-میگیرند",
+      "چه-چیزهایی-اینجا-قرار-نمیگیرند"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/codex-ai-tooling-installer",
+    "target": "/ai-toolkit/ai-tools/codex-ai-tooling-installer",
+    "anchors": [
+      "چه-چیزهایی-نصب-میشوند",
+      "profileهای-پشتیبانیشده",
+      "پیشنیازها",
+      "ابتدا-plan-بگیرید",
+      "powershell",
+      "posix",
+      "install",
+      "powershell-1",
+      "posix-1",
+      "هویت-پروژه-و-allowed-origin",
+      "verify",
+      "doctor",
+      "update",
+      "repair",
+      "فایل-installer-owned-که-توسط-کاربر-تغییر-کرده-است",
+      "uninstall",
+      "استفاده-از-serena",
+      "استفاده-از-graphify",
+      "context7-و-sentry",
+      "installer-چه-کاری-انجام-نمیدهد",
+      "مسیرهای-ownership-و-recovery",
+      "flow-پیشنهادی-برای-automation"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/codex-chatgpt-web",
+    "target": "/ai-toolkit/ai-tools/codex-chatgpt-web",
+    "anchors": [
+      "چرا-از-مدلهای-وب-در-codex-استفاده-کنیم",
+      "معماری-کلی",
+      "اسکرینشاتهای-demo-رسمی-پروژه",
+      "تفاوت-browser-only-و-full-harness",
+      "رفتار-مهم-pro",
+      "سیستمعاملهای-پشتیبانیشده",
+      "پیشنیازها",
+      "نصب-روی-windows",
+      "نصب-روی-macos-یا-linux",
+      "اجرا-از-source",
+      "راهاندازی-اولیه-اتصال-chatgpt-web-به-codex",
+      "استفاده-روزمره-از-مدلهای-وب-chatgpt-در-codex",
+      "راهاندازی-اختیاری-full-harness",
+      "full-harness-چه-چیزهایی-را-حفظ-میکند",
+      "آپدیت-یا-repair",
+      "windows",
+      "macoslinux",
+      "health-check-و-عملیات-روزمره",
+      "امنیت-و-حریم-خصوصی",
+      "troubleshooting",
+      "مدلهای-chatgpt-web-در-codex-دیده-نمیشوند",
+      "مدل-pro-دیده-نمیشود",
+      "ابزارهای-local-codex-در-دسترس-نیستند",
+      "chatgpt-pro-نمیتواند-فایل-ویرایش-کند",
+      "selectorهای-browser-از-کار-میافتند",
+      "سوالات-متداول-درباره-استفاده-از-مدلهای-وب-در-codex",
+      "آیا-میتوانم-مدلهای-chatgpt-web-را-مستقیم-داخل-codex-استفاده-کنم",
+      "آیا-میتوانم-chatgpt-pro-را-در-codex-استفاده-کنم",
+      "برای-استفاده-از-chatgpt-web-در-codex-به-openai-api-key-نیاز-دارم",
+      "آیا-codex-chatgpt-web-جای-codex-را-میگیرد",
+      "آیا-این-integration-رسمی-openai-است",
+      "منابع-اصلی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/codexpro",
+    "target": "/ai-toolkit/ai-tools/codexpro",
+    "anchors": [
+      "راهنماهای-موجود",
+      "مرز-package-manager",
+      "مرز-امنیتی-مهم",
+      "launcher-چند-provider-روی-windows"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/codexpro/linux-setup",
+    "target": "/ai-toolkit/ai-tools/codexpro/linux-setup",
+    "anchors": [
+      "پیشنیازها",
+      "نصب-codexpro",
+      "initialize-کردن-repository",
+      "اجرای-codexpro",
+      "حالت-local-only",
+      "گزینههای-public-https",
+      "cloudflare-tunnel-موقت",
+      "cloudflare-hostname-پایدار",
+      "ngrok",
+      "tailscale",
+      "اتصال-chatgpt",
+      "verification",
+      "چند-repository",
+      "راهنمای-filesystem-و-permission-در-linux",
+      "shell-و-path",
+      "اجرای-headless",
+      "update",
+      "troubleshooting",
+      "codexpro-command-not-found",
+      "chatgpt-وصل-نمیشود",
+      "repository-access-بیش-از-حد-broad-است",
+      "bash-لازم-نیست",
+      "write-toolها-نباید-advertise-شوند",
+      "acceptance-checklist",
+      "قانون-عملیاتی-پیشنهادی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/codexpro/macos-setup",
+    "target": "/ai-toolkit/ai-tools/codexpro/macos-setup",
+    "anchors": [
+      "پیشنیازها",
+      "نصب-codexpro",
+      "initialize-کردن-repository",
+      "اجرای-codexpro",
+      "حالت-local-only",
+      "گزینههای-public-https",
+      "cloudflare-tunnel-موقت",
+      "cloudflare-hostname-پایدار",
+      "ngrok",
+      "tailscale",
+      "اتصال-chatgpt",
+      "verification",
+      "چند-repository",
+      "راهنمای-filesystem-در-macos",
+      "shell-و-path",
+      "apple-silicon-و-intel",
+      "اجرای-headless",
+      "update",
+      "troubleshooting",
+      "codexpro-command-not-found",
+      "در-یک-terminal-کار-میکند-و-در-دیگری-نه",
+      "chatgpt-وصل-نمیشود",
+      "repository-access-بیش-از-حد-broad-است",
+      "macos-به-folder-دسترسی-نمیدهد",
+      "bash-لازم-نیست",
+      "acceptance-checklist",
+      "قانون-عملیاتی-پیشنهادی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/codexpro/windows-setup",
+    "target": "/ai-toolkit/ai-tools/codexpro/windows-setup",
+    "anchors": [
+      "providerهای-پشتیبانیشده",
+      "سیاست-نسخه",
+      "نصب-پیشنهادی",
+      "فقط-openai",
+      "فقط-cloudflare",
+      "فقط-ngrok",
+      "چند-provider",
+      "پیشنیازهای-مشترک",
+      "پیشنیازهای-هر-provider",
+      "openai-secure-mcp-tunnel",
+      "cloudflare-named-tunnel",
+      "ngrok",
+      "dispatcher-و-commandهای-cpx",
+      "اتصال-به-chatgpt",
+      "openai-secure-mcp-tunnel-1",
+      "cloudflare-و-ngrok",
+      "state-نصبشده",
+      "مرزهای-امنیتی",
+      "workspace-bash",
+      "direct-host-execution",
+      "secretهای-provider",
+      "verification",
+      "uninstall",
+      "troubleshooting",
+      "openai-local-healthy-است-ولی-chatgpt-disconnected-است",
+      "cloudflare-محلی-کار-میکند-ولی-public-endpoint-نه",
+      "ngrok-start-نمیشود",
+      "vpntunproxy-رفتار-tunnel-را-تغییر-میدهد",
+      "acceptance-checklist",
+      "قانون-مستندسازی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/repository-owned-ai-tooling",
+    "target": "/ai-toolkit/ai-tools/repository-owned-ai-tooling",
+    "anchors": [
+      "۱-ابتدا-مرز-مسئولیتها-را-تعریف-کنید",
+      "۲-capabilityها-را-قبل-از-implementation-طبقهبندی-کنید",
+      "۳-routing-را-صریح-و-deterministic-نگه-دارید",
+      "۴-portable-core-را-از-language-profile-جدا-کنید",
+      "۵-runtime-ownership-model-را-انتخاب-کنید",
+      "local-tool-و-remote-tool-را-یکی-نکنید",
+      "۶-local-runtime-را-harden-کنید",
+      "۷-runtime-identity-را-واقعی-بسازید",
+      "۸-supply-chain-را-pin-کنید",
+      "۹-authority-fileها-را-صریح-کنید",
+      "۱۰-bootstrap-readiness-و-doctor-را-جدا-کنید",
+      "bootstrap",
+      "quick-readiness",
+      "full-doctor",
+      "۱۱-lazy-execution-را-ترجیح-دهید",
+      "۱۲-state-cache-و-lock-را-صریح-مدیریت-کنید",
+      "۱۳-cache-validity-را-fingerprint-کنید",
+      "۱۴-persistent-volume-masking-را-مدیریت-کنید",
+      "۱۵-mcp-stdio-را-پاک-نگه-دارید",
+      "۱۶-protocol-path-واقعی-را-validate-کنید",
+      "۱۷-lifecycle-deterministic-را-جداگانه-test-کنید",
+      "۱۸-timeout-budget-مستقل-داشته-باشید",
+      "۱۹-architecture-analyzer-محدود-باید-dispatcher-داشته-باشد",
+      "۲۰-remote-connector-trust-boundary-متفاوت-دارد",
+      "۲۱-skill-باید-رفتار-specialist-را-encode-کند",
+      "۲۲-implementation-توسط-ai-را-scope-guard-کنید",
+      "۲۳-لایههای-validation",
+      "static-validation",
+      "unit-test",
+      "integration-test",
+      "end-to-end-routing",
+      "۲۴-leak-detection-را-با-delta-انجام-دهید",
+      "۲۵-documentation-بخشی-از-contract-است",
+      "۲۶-upgrade-process",
+      "۲۷-patternهای-troubleshooting-قابل-انتقال",
+      "۲۸-چه-چیزهایی-باید-project-specific-بمانند",
+      "۲۹-completion-checklist",
+      "architecture",
+      "reproducibility",
+      "security",
+      "lifecycle",
+      "validation",
+      "documentation",
+      "۳۰-اصل-طراحی",
+      "مطالعه-بیشتر"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/reusable-assets",
+    "target": "/ai-toolkit/ai-tools/reusable-assets",
+    "anchors": [
+      "انواع-رایج",
+      "محل-نگهداری-اهمیت-دارد",
+      "reuse-بدون-coupling-پنهان"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/ai-tools/setup-scripts",
+    "target": "/ai-toolkit/ai-tools/setup-scripts",
+    "anchors": [
+      "ویژگیهای-مورد-انتظار",
+      "اسکریپتهای-qbit-ai-toolkit"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/architecture",
+    "target": "/ai-toolkit/architecture",
+    "anchors": [
+      "مالکیت-assetها",
+      "مرزهای-repository",
+      "ترتیب-authority",
+      "namespaceهای-compatibility"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/asset-contract",
+    "target": "/ai-toolkit/asset-contract",
+    "anchors": [
+      "منبع-canonical",
+      "metadata-مصرفکننده",
+      "placeholderها",
+      "integrity"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/codex-ai-tooling",
+    "target": "/ai-toolkit/codex-ai-tooling",
+    "anchors": [
+      "hostها-و-profileها",
+      "عملیات-lifecycle",
+      "entrypointها",
+      "مدل-ownership",
+      "transaction-و-recovery",
+      "ایزولیشن-runtime",
+      "مرز-cli-آینده"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/conventions",
+    "target": "/ai-toolkit/conventions",
+    "anchors": []
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/engineering",
+    "target": "/ai-toolkit/engineering",
+    "anchors": [
+      "موضوعات"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/getting-started",
+    "target": "/ai-toolkit/getting-started",
+    "anchors": [
+      "ساختار-repository",
+      "توسعه-مستندات",
+      "اعتبارسنجی-repository",
+      "فرایند-documentation-first"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/mcp",
+    "target": "/ai-toolkit/mcp",
+    "anchors": [
+      "این-بخش-چه-چیزهایی-را-پوشش-میدهد"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/mcp/security",
+    "target": "/ai-toolkit/mcp/security",
+    "anchors": [
+      "کمترین-سطح-دسترسی",
+      "credentialها",
+      "مرز-اعتماد",
+      "network-و-filesystem",
+      "auditability"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/mcp/using-mcp",
+    "target": "/ai-toolkit/mcp/using-mcp",
+    "anchors": [
+      "روند-معمول",
+      "templateهای-پیکربندی",
+      "ترتیب-troubleshooting"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/overview",
+    "target": "/ai-toolkit/overview",
+    "anchors": [
+      "دارایی-پیادهسازیشده-فعلی",
+      "مدل-مستندسازی",
+      "حوزههای-مستندات"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering",
+    "target": "/ai-toolkit/prompt-engineering",
+    "anchors": [
+      "مسیر-یادگیری",
+      "مبانی",
+      "تکنیکها",
+      "سیستمها-و-workflowها",
+      "production-و-api",
+      "مثال-و-تمرین",
+      "ارتباط-با-repository",
+      "اصل-کلیدی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/api-and-model-controls",
+    "target": "/ai-toolkit/prompt-engineering/api-and-model-controls",
+    "anchors": [
+      "مسیر-فعلی-openai-api",
+      "instructions-و-role-پیامها",
+      "structured-outputs",
+      "function-calling-و-toolها",
+      "reasoning-control",
+      "verbosity",
+      "temperature-و-top-p",
+      "top-k",
+      "محدودیت-token-خروجی",
+      "presence-و-frequency-penalty",
+      "version-pinning-و-eval",
+      "اصطلاحات-قدیمی-را-مستقیم-کپی-نکنید"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/clarification-and-verification-loops",
+    "target": "/ai-toolkit/prompt-engineering/clarification-and-verification-loops",
+    "anchors": [
+      "pattern-1-قبل-از-اجرا-ابهام-را-رفع-کن",
+      "fieldهای-لازم-را-تعریف-کنید",
+      "material-ambiguity-را-تعریف-کنید",
+      "state-machine-برای-clarification",
+      "template-clarify-before-execute",
+      "task-brief-را-freeze-کنید",
+      "pattern-2-verify-and-repair",
+      "حلقه-verification",
+      "ترتیب-verification",
+      "pass-criteria-را-قبل-از-loop-تعریف-کنید",
+      "repair-policy",
+      "stop-condition",
+      "attempt-budget",
+      "template-bounded-repair-loop",
+      "prompt-loop-با-runtime-loop-فرق-دارد",
+      "self-review-داخل-یک-prompt",
+      "runtime-verification-loop",
+      "loop-نامحدود-نسازید",
+      "implementer-و-verifier-را-در-صورت-نیاز-جدا-کنید",
+      "run-ledger-نگه-دارید",
+      "anti-patternهای-رایج",
+      "flow-ترکیبی-پیشنهادی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/code-prompting",
+    "target": "/ai-toolkit/prompt-engineering/code-prompting",
+    "anchors": [
+      "تولید-کد",
+      "توضیح-کد",
+      "ترجمه-یا-مهاجرت-کد",
+      "دیباگ-یا-بازبینی-کد",
+      "اعتبارسنجی-ایمن"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/context-and-grounding",
+    "target": "/ai-toolkit/prompt-engineering/context-and-grounding",
+    "anchors": [
+      "context-window",
+      "conversation-state-در-api",
+      "حافظه-chatgpt-یک-feature-محصول-است",
+      "tool-use",
+      "چه-زمانی-retrieval-بهتر-از-prompt-است",
+      "retrieval-augmented-generation-rag",
+      "رفتار-در-نبود-پاسخ",
+      "retrieved-content-غیرقابل-اعتماد-است",
+      "citation-discipline",
+      "context-یک-budget-است"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/evaluation",
+    "target": "/ai-toolkit/prompt-engineering/evaluation",
+    "anchors": [
+      "قبل-از-تغییر-wording-موفقیت-را-تعریف-کنید",
+      "eval-set-نماینده-بسازید",
+      "expected-output-یا-rubric",
+      "behavior-را-تست-کنید-نه-wording-را",
+      "revisionها-را-روی-یک-set-ثابت-مقایسه-کنید",
+      "execution-context-را-ثبت-کنید",
+      "ارزیابی-خودکار-و-انسانی",
+      "security-eval",
+      "structured-output-eval",
+      "publish-gate",
+      "مدیریت-prompt",
+      "بهینهسازی-خودکار-پرامپت"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/exercises",
+    "target": "/ai-toolkit/prompt-engineering/exercises",
+    "anchors": [
+      "۱-بازنویسی-یک-پرامپت-مبهم",
+      "۲-few-shot-classification",
+      "۳-reasoning-بدون-درخواست-chain-of-thought-خصوصی",
+      "۴-prompt-دیباگ",
+      "۵-agent-پشتیبانی-امن",
+      "۶-rag-و-no-answer-behavior",
+      "۷-structured-output",
+      "۸-regression-test-پرامپت"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/fundamentals",
+    "target": "/ai-toolkit/prompt-engineering/fundamentals",
+    "anchors": [
+      "پرامپت-چیست",
+      "مدل-زبانی-چگونه-پاسخ-میدهد",
+      "دستور-داده-و-مثال-را-جدا-کنید",
+      "نقش-پیامها-و-اولویت-دستورها",
+      "chatgpt-با-api-یکسان-نیست",
+      "مدل-ذهنی-پیشنهادی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/glossary-and-references",
+    "target": "/ai-toolkit/prompt-engineering/glossary-and-references",
+    "anchors": [
+      "واژهنامه",
+      "اصلاحات-اصلی-نسبت-به-جزوه-v4",
+      "منابع-پژوهشی-پایه",
+      "منابع-عملیاتی-فعلی",
+      "تاریخ-بازبینی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/multimodal-prompting",
+    "target": "/ai-toolkit/prompt-engineering/multimodal-prompting",
+    "anchors": [
+      "قرارداد-شواهد-را-روشن-کنید",
+      "جزئیات-هر-نوع-داده",
+      "کل-فرایند-را-ارزیابی-کنید"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/patterns",
+    "target": "/ai-toolkit/prompt-engineering/patterns",
+    "anchors": [
+      "ابتدا-zero-shot",
+      "one-shot-prompting",
+      "few-shot",
+      "role-و-perspective",
+      "step-back-prompting",
+      "کار-پیچیده-را-مرحلهبندی-کنید",
+      "critique-و-revision",
+      "استخراج-ساختاریافته",
+      "کار-با-ابزار",
+      "پاسخ-grounded",
+      "handoff-بین-agentها",
+      "از-folklore-پرامپت-دوری-کنید"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/prompt-systems-and-orchestration",
+    "target": "/ai-toolkit/prompt-engineering/prompt-systems-and-orchestration",
+    "anchors": [
+      "اجزای-اصلی",
+      "workflow-یا-agent-driven-flow",
+      "معماری-پیشنهادی-implementation---test---security",
+      "یک-chat-یا-contextهای-جدا",
+      "handoff-ساختاریافته",
+      "manager-در-برابر-handoff",
+      "manager--agents-as-tools",
+      "handoff",
+      "داخل-skill-چه-چیزی-قرار-بگیرد",
+      "custom-gpt-یا-custom-assistant-چه-نقشی-دارد",
+      "workflow-فقط-در-ui",
+      "workflow-برنامهنویسیشده",
+      "agentهای-موازی",
+      "independence-یک-ویژگی-معماری-است",
+      "معماری-پیشنهادی-برای-workflowهای-reusable",
+      "منابع-رسمی"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/reasoning-and-agents",
+    "target": "/ai-toolkit/prompt-engineering/reasoning-and-agents",
+    "anchors": [
+      "chain-of-thought-زمینه-تاریخی",
+      "reasoning-effort",
+      "self-consistency",
+      "react",
+      "tree-of-thoughts",
+      "plan-then-execute",
+      "verification-از-verbosity-مهمتر-است",
+      "چند-agent-چه-زمانی-ارزش-دارد"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/security",
+    "target": "/ai-toolkit/prompt-engineering/security",
+    "anchors": [
+      "prompt-injection",
+      "system-prompt-مرز-secret-نیست",
+      "external-content-را-data-در-نظر-بگیرید",
+      "least-privilege-برای-toolها",
+      "human-approval-برای-action-پرریسک",
+      "خروجی-مدل-را-validate-کنید",
+      "امنیت-rag-و-retrieval",
+      "memory-و-context-پایدار",
+      "logging-و-observability",
+      "adversarial-eval"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/templates",
+    "target": "/ai-toolkit/prompt-engineering/templates",
+    "anchors": [
+      "آموزش",
+      "خلاصهسازی",
+      "مقایسه",
+      "دیباگ",
+      "چتبات-پشتیبانی",
+      "faq",
+      "rag-همراه-citation",
+      "استخراج-ساختاریافته",
+      "engineering-implementation-handoff",
+      "review-prompt",
+      "hygiene-تمپلیت"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/prompt-engineering/writing-prompts",
+    "target": "/ai-toolkit/prompt-engineering/writing-prompts",
+    "anchors": [
+      "ساختار-پیشنهادی",
+      "مثال-ضعیف-و-بهتر",
+      "ابهام-را-کم-کنید",
+      "context-را-درست-اندازه-بگیرید",
+      "دستور-را-از-داده-غیرقابل-اعتماد-جدا-کنید",
+      "الگو-و-متغیرهای-قابل-استفادهٔ-مجدد",
+      "دستور-مثبت-و-concrete-را-ترجیح-دهید",
+      "سیاست-سؤال-تکمیلی",
+      "قالب-خروجی-متن-یا-schema",
+      "خطاهای-رایج",
+      "بهبود-iterative"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/security",
+    "target": "/ai-toolkit/security",
+    "anchors": [
+      "قواعد-پایه",
+      "ایزولیشن-runtime",
+      "github-pages"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": "fa",
+    "old": "https://ai-toolkit.qbit.click/fa/versioning",
+    "target": "/ai-toolkit/versioning",
+    "anchors": [
+      "ورودیهای-immutable",
+      "compatibility",
+      "نظم-release"
+    ]
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/img/codex-chatgpt-web/codex-web-model.png",
+    "target": "/img/codex-chatgpt-web/codex-web-model.png"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/fa/img/codex-chatgpt-web/codex-web-model.png",
+    "target": "/img/codex-chatgpt-web/codex-web-model.png"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/img/codex-chatgpt-web/launcher-setup.png",
+    "target": "/img/codex-chatgpt-web/launcher-setup.png"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/fa/img/codex-chatgpt-web/launcher-setup.png",
+    "target": "/img/codex-chatgpt-web/launcher-setup.png"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/img/codex-chatgpt-web/model-picker.png",
+    "target": "/img/codex-chatgpt-web/model-picker.png"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/fa/img/codex-chatgpt-web/model-picker.png",
+    "target": "/img/codex-chatgpt-web/model-picker.png"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/img/favicon.ico",
+    "target": "/img/favicon.ico"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/fa/img/favicon.ico",
+    "target": "/img/favicon.ico"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/img/qbit-ai-toolkit-logo.svg",
+    "target": "/img/qbit-ai-toolkit-logo.svg"
+  },
+  {
+    "product": "toolkit",
+    "locale": null,
+    "old": "https://ai-toolkit.qbit.click/fa/img/qbit-ai-toolkit-logo.svg",
+    "target": "/img/qbit-ai-toolkit-logo.svg"
+  }
+]
