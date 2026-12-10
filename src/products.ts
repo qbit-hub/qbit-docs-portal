@@ -3,7 +3,7 @@ import {useLocation} from '@docusaurus/router';
 
 export type Product = 'console' | 'cli' | 'toolkit';
 export type Locale = 'fa' | 'en';
-type LocalText = readonly [en: string, fa: string];
+export type LocalText = readonly [en: string, fa: string];
 
 export type LandingData = {
   title: string;
@@ -34,7 +34,7 @@ type ProductConfig = {
 export const products: Record<Product, ProductConfig> = {
   console: {
     name: 'Qbit Console',
-    home: '/',
+    home: '/console/',
     prefix: '',
     start: '/guide/getting-started',
     search: '/search',
@@ -84,14 +84,17 @@ export const products: Record<Product, ProductConfig> = {
 export function usePortal() {
   const {siteConfig, i18n} = useDocusaurusContext();
   const {pathname, search} = useLocation();
-  const path = '/' + pathname.slice(siteConfig.baseUrl.replace(/\/$/, '').length).replace(/^\//, '');
+  const basePath = siteConfig.baseUrl.replace(/\/$/, '');
+  const path = pathname.slice(basePath.length).replace(/\/$/, '') || '/';
   const from = path === '/search/all' ? new URLSearchParams(search).get('product') : null;
   const product = (Object.keys(products) as Product[]).find((key) => {
-    const {prefix} = products[key];
-    return key === from || (prefix && (path === prefix || path.startsWith(prefix + '/')));
-  }) ?? 'console';
+    const {home, search: searchPath} = products[key];
+    return key === from || path === home.slice(0, -1) || path.startsWith(home) ||
+      path === searchPath || (key === 'console' && path.startsWith('/guide/'));
+  });
   return {
     product,
+    isHome: path === '/',
     locale: i18n.currentLocale as Locale,
     label: ([en, fa]: LocalText) => i18n.currentLocale === 'en' ? en : fa,
   };

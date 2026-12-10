@@ -14,22 +14,24 @@ function ProductNavigation({mobile, onClick}: {mobile?: boolean; onClick?: () =>
       <select
         className="portal-selector"
         aria-label={label(['Product', 'محصول'])}
-        value={product}
+        value={product ?? ''}
         onChange={(event) => {
-          history.push(withBaseUrl(products[event.target.value as Product].home));
+          const selected = event.target.value as Product | '';
+          history.push(withBaseUrl(selected ? products[selected].home : '/'));
           onClick?.();
         }}>
+        <option value="">{label(['All products', 'همه محصولات'])}</option>
         {(Object.keys(products) as Product[]).map((id) => (
           <option value={id} key={id}>{products[id].name}</option>
         ))}
       </select>
-      {products[product].links.map(({path, label: text}) => (
+      {product && products[product].links.map(({path, label: text}) => (
         <Link key={path} to={path} className={className} onClick={onClick}>{label(text)}</Link>
       ))}
-      {mobile && <Link className={className} to={products[product].search} onClick={onClick}>
+      {mobile && product && <Link className={className} to={products[product].search} onClick={onClick}>
         {label(['Search this product', 'جست‌وجو در این محصول'])}
       </Link>}
-      {mobile && <Link className={className} to={`/search/all?product=${product}`} onClick={onClick}>
+      {mobile && <Link className={className} to={product ? `/search/all?product=${product}` : '/search/all'} onClick={onClick}>
         {label(['Search all products', 'جست‌وجو در همه محصولات'])}
       </Link>}
     </>

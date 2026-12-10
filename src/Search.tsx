@@ -58,14 +58,14 @@ export default function Search({scope}: {scope: Product | 'all'}) {
   const title = label([`Search ${name}`, `جست‌وجو در ${name}`]);
   const matches = status === 'ready' ? results(entries, query) : [];
   const parameters = new URLSearchParams(query ? {q: query} : {});
-  const scopedUrl = products[product].search + (query ? '?' + parameters.toString() : '');
-  parameters.set('product', product);
+  const scopedUrl = product ? products[product].search + (query ? '?' + parameters.toString() : '') : null;
+  if (product) parameters.set('product', product);
   const globalUrl = '/search/all?' + parameters.toString();
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const updated = new URLSearchParams();
     if (input.trim()) updated.set('q', input.trim());
-    if (all) updated.set('product', product);
+    if (all && product) updated.set('product', product);
     history.push(pathname + (updated.size ? '?' + updated.toString() : ''));
   }
 
@@ -81,10 +81,8 @@ export default function Search({scope}: {scope: Product | 'all'}) {
             <button type="submit" className="button button--primary">{label(['Search', 'جست‌وجو'])}</button>
           </div>
         </form>
-        <Link to={all ? scopedUrl : globalUrl}>
-          {all ? label(['Search this product', 'جست‌وجو در این محصول']) :
-            label(['Search all products', 'جست‌وجو در همه محصولات'])}
-        </Link>
+        {all ? scopedUrl && <Link to={scopedUrl}>{label(['Search this product', 'جست‌وجو در این محصول'])}</Link>
+          : <Link to={globalUrl}>{label(['Search all products', 'جست‌وجو در همه محصولات'])}</Link>}
         <div className="portal-search-results" aria-live="polite">
           {status === 'loading' && <p>{label(['Loading search…', 'در حال بارگیری جست‌وجو…'])}</p>}
           {status === 'error' && <p>{label(['Search is unavailable.', 'جست‌وجو در دسترس نیست.'])}</p>}
@@ -95,7 +93,7 @@ export default function Search({scope}: {scope: Product | 'all'}) {
               {matches.map(({entry}) => (
                 <li key={entry.path} data-product={entry.product}>
                   <Link to={entry.path}>{entry.title}</Link>
-                  {all && <span>{products[entry.product].name}</span>}
+                  {all && <span><bdi dir="ltr">{products[entry.product].name}</bdi></span>}
                 </li>
               ))}
             </ul>

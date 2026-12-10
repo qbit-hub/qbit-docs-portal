@@ -8,6 +8,9 @@ const origin = process.env.DOCS_SITE_URL ?? 'https://docs.qbit.click';
 const legacy = JSON.parse(readFileSync(new URL('../legacy-routes.json', import.meta.url), 'utf8'));
 const sources = JSON.parse(readFileSync(new URL('../sources.json', import.meta.url), 'utf8'));
 const assets = new Set(Object.values(sources).flatMap(({assets: files}) => files.map(([, path]) => path)));
+const localAsset = 'licenses/vazirmatn.txt';
+const productLandings = ['console', 'cli', 'ai-toolkit'];
+const portalPages = new Set(['/console', '/search/all']);
 const locales = ['fa', 'en'];
 const products = ['console', 'cli', 'toolkit'];
 const errors = [];
@@ -34,8 +37,9 @@ for (const path of readdirSync(output, {recursive: true, withFileTypes: true})) 
   const file = relative(output, diskPath).replaceAll('\\', '/');
   outputFiles.add(file);
   const unlocalized = file.replace(/^en\//, '');
-  if (assets.has(unlocalized)) {
-    if (!readFileSync(diskPath).equals(readFileSync(join('.stage/content/static', unlocalized)))) {
+  if (assets.has(unlocalized) || unlocalized === localAsset) {
+    const source = unlocalized === localAsset ? 'static' : '.stage/content/static';
+    if (!readFileSync(diskPath).equals(readFileSync(join(source, unlocalized)))) {
       errors.push(`Unexpected asset contents ${file}`);
     }
     continue;
@@ -72,7 +76,7 @@ for (const path of readdirSync(output, {recursive: true, withFileTypes: true})) 
     });
     if (!title) errors.push(`Missing document heading in ${route}`);
   } else if (!legacy.some((row) => row.locale && normalize(row.target) === route) &&
-      localizedPath !== '/search/all') {
+      !portalPages.has(localizedPath)) {
     errors.push(`Unexpected standalone page ${route}`);
   }
 }
@@ -132,10 +136,11 @@ for (const locale of locales) {
 if (errors.length) throw new Error(errors.join('\n'));
 
 for (const locale of locales) {
-  for (const section of ['cli', 'ai-toolkit']) {
+  for (const section of productLandings) {
     // Keep the extensionless canonical URLs and serve the documented
     // trailing-slash entries on directory-based static hosts as well.
     const folder = join(output, prefix(locale), section);
+    mkdirSync(folder, {recursive: true});
     copyFileSync(join(output, prefix(locale), section + '.html'), join(folder, 'index.html'));
   }
   const directory = join(output, prefix(locale), 'search-index');

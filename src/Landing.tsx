@@ -16,7 +16,7 @@ export default function Landing({product}: {product: Product}) {
           <div className="container">
             <div className="portal-hero-copy">
               <img src={logo} alt="" width="58" height="58" />
-              <p className="portal-product-name">{name}</p>
+              <p className="portal-product-name"><bdi dir="ltr">{name}</bdi></p>
               <h1>{data.title}</h1>
               <p className="portal-subtitle">{data.subtitle}</p>
               <div className="portal-actions">

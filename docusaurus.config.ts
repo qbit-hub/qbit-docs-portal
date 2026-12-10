@@ -40,9 +40,11 @@ export default function configure(): Config {
     favicon: 'favicon.svg',
     organizationName: 'qbit-hub',
     projectName: 'qbit-docs-portal',
-    future: {v4: true, faster: true},
+    // Both Pages layouts can be built in the same checkout. Extracted CSS
+    // must use the current build's asset base path.
+    future: {v4: true, faster: {rspackPersistentCache: false}},
     trailingSlash: false,
-    staticDirectories: [`${stage}/static`],
+    staticDirectories: [`${stage}/static`, './static'],
     onBrokenLinks: 'throw',
     onBrokenAnchors: 'throw',
     onDuplicateRoutes: 'throw',
@@ -64,6 +66,18 @@ export default function configure(): Config {
     plugins: [
       ['@docusaurus/plugin-content-docs', {id: 'cli', ...docs('cli')}],
       ['@docusaurus/plugin-content-docs', {id: 'toolkit', ...docs('toolkit')}],
+      () => ({
+        name: 'qbit-native-css-layers',
+        configurePostCss(options) {
+          // Flattening separate CSS files loses the layer order between
+          // Infima and the portal's unlayered styles.
+          const preset = options.plugins.find(
+            (plugin) => Array.isArray(plugin) && String(plugin[0]).includes('postcss-preset-env'),
+          );
+          if (Array.isArray(preset)) preset[1].features = {...preset[1].features, 'cascade-layers': false};
+          return options;
+        },
+      }),
       ({i18n}) => ({
         name: 'qbit-source-content',
         async contentLoaded({actions}) {
