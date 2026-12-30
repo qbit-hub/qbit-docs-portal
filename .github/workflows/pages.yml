@@ -21,6 +21,8 @@ jobs:
       DOCS_BASE_PATH: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && '/' || '/qbit-docs-portal/' }}
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
@@ -37,14 +39,73 @@ jobs:
       - run: bunx playwright install --with-deps chromium
       - name: Test production build in Chromium
         run: bun run test:browser
+      - name: Package the validated PR build
+        if: github.event_name == 'pull_request'
+        env:
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          mkdir stage-artifact
+          tar -czf stage-artifact/site.tar.gz -C build .
+          node --input-type=module <<'JS'
+          import {createHash} from 'node:crypto';
+          import {readFileSync, writeFileSync} from 'node:fs';
+
+          const site = 'site.tar.gz';
+          const sha256 = createHash('sha256').update(readFileSync(`stage-artifact/${site}`)).digest('hex');
+          const metadata = {
+            repository: process.env.GITHUB_REPOSITORY,
+            ref: process.env.GITHUB_REF,
+            pullRequestHead: process.env.PR_HEAD_SHA,
+            buildCommit: process.env.GITHUB_SHA,
+            runId: process.env.GITHUB_RUN_ID,
+            runAttempt: process.env.GITHUB_RUN_ATTEMPT,
+            basePath: process.env.DOCS_BASE_PATH,
+            site,
+            sha256,
+          };
+          writeFileSync('stage-artifact/provenance.json', `${JSON.stringify(metadata, null, 2)}\n`);
+          JS
+      - name: Upload the Stage artifact
+        if: github.event_name == 'pull_request'
+        id: stage
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: portal-stage-${{ github.event.pull_request.head.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: stage-artifact/
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+      - name: Record the Stage artifact identity
+        if: github.event_name == 'pull_request'
+        env:
+          STAGE_ARTIFACT_ID: ${{ steps.stage.outputs.artifact-id }}
+          STAGE_ARTIFACT_URL: ${{ steps.stage.outputs.artifact-url }}
+          STAGE_ARTIFACT_DIGEST: ${{ steps.stage.outputs.artifact-digest }}
+        run: |
+          [[ "$STAGE_ARTIFACT_ID" =~ ^[0-9]+$ && "$STAGE_ARTIFACT_DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          printf '### Stage artifact\n\n- [Artifact %s](%s)\n- SHA-256 `%s`\n' \
+            "$STAGE_ARTIFACT_ID" "$STAGE_ARTIFACT_URL" "$STAGE_ARTIFACT_DIGEST" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           path: build
 
+  validation:
+    name: Portal validation
+    if: always()
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Require a successful build and validation
+        env:
+          BUILD_RESULT: ${{ needs.build.result }}
+        run: test "$BUILD_RESULT" = success
+
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
+    needs: validation
     runs-on: ubuntu-latest
     permissions:
       pages: write
