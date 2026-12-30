@@ -1,7 +1,8 @@
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useLocation} from '@docusaurus/router';
 
-export type Product = 'console' | 'cli' | 'toolkit';
+export type SourceProduct = 'console' | 'cli' | 'toolkit';
+export type Product = SourceProduct | 'qnest';
 export type Locale = 'fa' | 'en';
 export type LocalText = readonly [en: string, fa: string];
 
@@ -37,7 +38,7 @@ export const products: Record<Product, ProductConfig> = {
     home: '/console/',
     prefix: '',
     start: '/guide/getting-started',
-    search: '/search',
+    search: '/search/console',
     featured: '/guide/remote-servers',
     icon: '/favicon.svg',
     repo: 'qbit-console-user-docs',
@@ -52,7 +53,7 @@ export const products: Record<Product, ProductConfig> = {
     home: '/cli/',
     prefix: '/cli',
     start: '/cli/guide/getting-started',
-    search: '/cli/search',
+    search: '/search/cli',
     featured: '/cli/guide/download-install',
     icon: '/icon.svg',
     repo: 'qbit-cli',
@@ -67,7 +68,7 @@ export const products: Record<Product, ProductConfig> = {
     home: '/ai-toolkit/',
     prefix: '/ai-toolkit',
     start: '/ai-toolkit/getting-started',
-    search: '/ai-toolkit/search',
+    search: '/search/ai-toolkit',
     featured: '/ai-toolkit/codex-ai-tooling',
     icon: '/img/qbit-ai-toolkit-logo.svg',
     repo: 'qbit-ai-toolkit',
@@ -79,6 +80,21 @@ export const products: Record<Product, ProductConfig> = {
       {path: '/ai-toolkit/engineering', label: ['Engineering', 'مهندسی']},
     ],
   },
+  qnest: {
+    name: 'QNest',
+    home: '/qnest/',
+    prefix: '/qnest',
+    start: '/qnest/quickstart',
+    search: '/search/qnest',
+    featured: '/qnest/api-reference',
+    icon: '/brand/qbit-docs-mark.png',
+    repo: 'qnest',
+    links: [
+      {path: '/qnest/installation', label: ['Installation', 'نصب']},
+      {path: '/qnest/quickstart', label: ['Quickstart', 'شروع سریع']},
+      {path: '/qnest/api-reference', label: ['Runtime API', 'مرجع API']},
+    ],
+  },
 };
 
 export function usePortal() {
@@ -87,14 +103,20 @@ export function usePortal() {
   const basePath = siteConfig.baseUrl.replace(/\/$/, '');
   const path = pathname.slice(basePath.length).replace(/\/$/, '') || '/';
   const from = path === '/search/all' ? new URLSearchParams(search).get('product') : null;
-  const product = (Object.keys(products) as Product[]).find((key) => {
+  const qnestPreview = siteConfig.customFields?.qnestLocalPreview === true;
+  const availableProducts = (Object.keys(products) as Product[])
+    .filter((key) => key !== 'qnest' || (qnestPreview && i18n.currentLocale === 'en'));
+  const product = availableProducts.find((key) => {
     const {home, search: searchPath} = products[key];
     return key === from || path === home.slice(0, -1) || path.startsWith(home) ||
       path === searchPath || (key === 'console' && path.startsWith('/guide/'));
   });
   return {
     product,
+    availableProducts,
+    qnestPreview,
     isHome: path === '/',
+    isSearch: /^\/search(?:\/|$)/.test(path) || path === '/cli/search' || path === '/ai-toolkit/search',
     locale: i18n.currentLocale as Locale,
     label: ([en, fa]: LocalText) => i18n.currentLocale === 'en' ? en : fa,
   };

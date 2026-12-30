@@ -103,13 +103,6 @@
         "workspaces.md"
       ]
     ],
-    "translationMetadata": [
-      "i18n/en/docusaurus-plugin-content-docs/current.json",
-      "i18n/fa/docusaurus-plugin-content-docs/current.json"
-    ],
-    "sidebar": "sidebars.ts",
-    "landing": "src/pages/index.tsx",
-    "cleanLanding": "landing.json",
     "assets": [
       [
         "static/favicon.svg",
@@ -205,13 +198,6 @@
         "upgrade.md"
       ]
     ],
-    "translationMetadata": [
-      "user-docs/i18n/en/docusaurus-plugin-content-docs/current.json",
-      "user-docs/i18n/fa/docusaurus-plugin-content-docs/current.json"
-    ],
-    "sidebar": "user-docs/sidebars.ts",
-    "landing": "user-docs/src/pages/index.tsx",
-    "cleanLanding": "user-docs/landing.json",
     "assets": [
       [
         "user-docs/static/icon.svg",
@@ -239,42 +225,6 @@
       [
         "docs/agents/ready-made-skills.md",
         "agents/ready-made-skills.md"
-      ],
-      [
-        "docs/ai-tooling/README.md",
-        "ai-tooling/README.md"
-      ],
-      [
-        "docs/ai-tooling/architecture.md",
-        "ai-tooling/architecture.md"
-      ],
-      [
-        "docs/ai-tooling/continuity-v2.md",
-        "ai-tooling/continuity-v2.md"
-      ],
-      [
-        "docs/ai-tooling/installer-rollout.md",
-        "ai-tooling/installer-rollout.md"
-      ],
-      [
-        "docs/ai-tooling/maintenance.md",
-        "ai-tooling/maintenance.md"
-      ],
-      [
-        "docs/ai-tooling/onboarding.md",
-        "ai-tooling/onboarding.md"
-      ],
-      [
-        "docs/ai-tooling/project-local-vs-installer.md",
-        "ai-tooling/project-local-vs-installer.md"
-      ],
-      [
-        "docs/ai-tooling/troubleshooting.md",
-        "ai-tooling/troubleshooting.md"
-      ],
-      [
-        "docs/ai-tooling/versions.md",
-        "ai-tooling/versions.md"
       ],
       [
         "docs/ai-tools/codex-ai-tooling-installer.md",
@@ -447,38 +397,6 @@
         "agents/ready-made-skills.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/README.md",
-        "ai-tooling/README.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/architecture.md",
-        "ai-tooling/architecture.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/continuity-v2.md",
-        "ai-tooling/continuity-v2.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/maintenance.md",
-        "ai-tooling/maintenance.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/onboarding.md",
-        "ai-tooling/onboarding.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/project-local-vs-installer.md",
-        "ai-tooling/project-local-vs-installer.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/troubleshooting.md",
-        "ai-tooling/troubleshooting.md"
-      ],
-      [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/versions.md",
-        "ai-tooling/versions.md"
-      ],
-      [
         "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codex-ai-tooling-installer.md",
         "ai-tools/codex-ai-tooling-installer.md"
       ],
@@ -631,11 +549,6 @@
         "versioning.md"
       ]
     ],
-    "translationMetadata": [
-      "website/i18n/fa/docusaurus-plugin-content-docs/current.json"
-    ],
-    "sidebar": "website/sidebars.ts",
-    "landing": "website/src/pages/index.tsx",
     "assets": [
       [
         "website/static/img/codex-chatgpt-web/codex-web-model.png",

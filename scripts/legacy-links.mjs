@@ -74,7 +74,15 @@ export default function legacyLinks({product, siteBase, siteOrigin}) {
       if (['link', 'definition', 'image'].includes(node.type) && typeof node.url === 'string') {
         node.url = rewrite(node.url);
       }
-      for (const child of node.children ?? []) visit(child);
+      if (!node.children) return;
+      if (product === 'toolkit') {
+        // Keep the citation's text while withholding its internal destination.
+        node.children = node.children.flatMap((child) =>
+          child.type === 'link' && child.url === '../ai-tooling/installer-rollout.md'
+            ? child.children : [child],
+        );
+      }
+      for (const child of node.children) visit(child);
     }
     visit(tree);
   };

@@ -3,7 +3,7 @@ import type {Options, ThemeConfig} from '@docusaurus/preset-classic';
 import type {Config} from '@docusaurus/types';
 import {themes} from 'prism-react-renderer';
 import sources from './sources.json';
-import type {LandingData, Locale, Product} from './src/products';
+import type {LandingData, Locale, SourceProduct as Product} from './src/products';
 import legacyLinks from './scripts/legacy-links.mjs';
 
 const url = process.env.DOCS_SITE_URL ?? 'https://docs.qbit.click';
@@ -37,7 +37,7 @@ export default function configure(): Config {
     title: 'Qbit Developer Docs',
     url,
     baseUrl,
-    favicon: 'favicon.svg',
+    favicon: 'brand/qbit-docs-mark.png',
     organizationName: 'qbit-hub',
     projectName: 'qbit-docs-portal',
     // Both Pages layouts can be built in the same checkout. Extracted CSS
@@ -92,7 +92,7 @@ export default function configure(): Config {
     themeConfig: {
       navbar: {
         title: 'Qbit Developer Docs',
-        logo: {alt: '', src: 'favicon.svg'},
+        logo: {alt: '', src: 'brand/qbit-docs-mark.png'},
         items: [
           {type: 'custom-product', position: 'left'},
           {type: 'search', position: 'right'},
