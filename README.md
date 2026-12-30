@@ -2,6 +2,8 @@
 
 The portal builds the canonical public docs for Console, CLI, and AI Toolkit. Persian is served at the site root and English under `/en/`. Each product has its own Docusaurus docs instance and search index. The **Search all products** link searches the combined index for the current language.
 
+The portal homepages link to Console at `/console/` and `/en/console/`, alongside CLI, AI Toolkit, and the external Prismode UI docs. Existing Console guides and search keep their established URLs. Persian typography uses the self-hosted Vazirmatn variable WOFF2 files from the pinned Fontsource package, distributed with the [SIL Open Font License](static/licenses/vazirmatn.txt).
+
 ## Publishing inventory
 
 - [sources.json](sources.json) records the repositories, full commit pins, and exact public files. The staged content lives under ignored `.stage/content/`. The GitHub Actions workflow publishes only the verified build.
