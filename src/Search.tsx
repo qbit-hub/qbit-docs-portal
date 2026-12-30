@@ -61,6 +61,7 @@ export default function Search({scope, legacy = false}: {scope: Scope; legacy?: 
   // Pre-rendered HTML cannot see the URL query. Read it after hydration.
   const query = isBrowser ? new URLSearchParams(search).get('q') ?? '' : '';
   const [input, setInput] = useState(query);
+  const [ready, setReady] = useState(false);
   const [loaded, setLoaded] = useState<SearchIndex>();
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
@@ -82,12 +83,15 @@ export default function Search({scope, legacy = false}: {scope: Scope; legacy?: 
   }, [legacy, history, canonicalPath, search, hash]);
 
   useEffect(() => {
+    if (!isBrowser) return;
+    // Keep the static form disabled until React has applied the URL query.
     setInput(query);
     dismiss();
-  }, [query, index]);
+    setReady(true);
+  }, [isBrowser, query, index]);
   useEffect(() => {
-    if (state?.focusSearch) field.current?.focus();
-  }, [state]);
+    if (ready && state?.focusSearch) field.current?.focus();
+  }, [ready, state]);
   useEffect(() => {
     if (activeId) document.getElementById(activeId)?.scrollIntoView({block: 'nearest'});
   }, [activeId]);
@@ -165,7 +169,7 @@ export default function Search({scope, legacy = false}: {scope: Scope; legacy?: 
               <div className="portal-search-field">
                 <span className="portal-search-icon" aria-hidden="true" />
                 <input ref={field}
-                  id="portal-query" type="text" role="combobox" name="q" dir="auto" value={input}
+                  id="portal-query" type="text" role="combobox" name="q" dir="auto" value={input} disabled={!ready}
                   placeholder={label(['Find a guide, command, or topic', 'راهنما، دستور یا موضوعی پیدا کنید'])}
                   autoComplete="off" enterKeyHint="search" aria-autocomplete="list" aria-expanded={expanded}
                   aria-controls={expanded ? listboxId : undefined} aria-activedescendant={activeId}
@@ -192,7 +196,9 @@ export default function Search({scope, legacy = false}: {scope: Scope; legacy?: 
                   </ul>
                 )}
               </div>
-              <button type="submit" className="button button--primary">{label(['Search', 'جست‌وجو'])}</button>
+              <button type="submit" disabled={!ready} className="button button--primary">
+                {label(['Search', 'جست‌وجو'])}
+              </button>
             </div>
           </form>
         </header>

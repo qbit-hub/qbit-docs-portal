@@ -242,8 +242,20 @@ test('autocomplete uses the loaded global index, shows product names and opens t
 });
 
 test('autocomplete keeps input focus and supports Arrow keys, Escape and Enter in a product scope', async ({page, baseURL}) => {
-  await page.goto('./en/search/console');
+  let releaseScripts!: () => void;
+  const scriptsReady = new Promise<void>((resolve) => { releaseScripts = resolve; });
+  await page.route('**/assets/js/*.js', async (route) => {
+    await scriptsReady;
+    await route.continue();
+  });
   const field = page.getByRole('combobox', {name: 'Search terms'});
+  try {
+    await page.goto('./en/search/console', {waitUntil: 'commit'});
+    await expect(field).toBeDisabled();
+    await expect(page.getByRole('button', {name: 'Search', exact: true})).toBeDisabled();
+  } finally {
+    releaseScripts();
+  }
   const popup = page.getByRole('listbox', {name: 'Suggested documents'});
   const options = popup.getByRole('option');
   await field.fill('monitor');
