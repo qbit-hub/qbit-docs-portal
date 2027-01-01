@@ -104,14 +104,14 @@ test('stages all three products from content-only checkouts using Portal present
 test.each([
   ['standalone website metadata fields', (sources) => { sources.console.sidebar = 'sidebars.ts'; }, 'Expected only canonical content fields'],
   ['an upstream metadata file presented as Markdown', (sources) => {
-    sources.console.docs.push(['i18n/en/docusaurus-plugin-content-docs/current.json', 'extra.md']);
+    sources.console.docs.push(['docs/i18n/en/code.json', 'extra.md']);
   }, 'Unapproved file type'],
   ['an internal canonical document under a different destination', (sources) => {
     sources.toolkit.docs.push(['docs/ai-tooling/architecture.md', 'internal-alias.md']);
   }, 'outside the Portal publication allowlist'],
   ['an internal Persian translation', (sources) => {
     sources.toolkit.translations.push([
-      'website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/maintenance.md', 'maintenance.md',
+      'docs/i18n/fa/ai-tooling/maintenance.md', 'maintenance.md',
     ]);
   }, 'outside the Portal publication allowlist'],
   ['an internal Toolkit destination for a public document', (sources) => {

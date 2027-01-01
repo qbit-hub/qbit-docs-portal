@@ -83,7 +83,7 @@ for (const locale of ['fa', 'en']) {
     expect(article).not.toContain('installer-rollout');
     const sourcePath = locale === 'en'
       ? 'docs/ai-tools/codex-ai-tooling-installer.md'
-      : 'website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codex-ai-tooling-installer.md';
+      : 'docs/i18n/fa/ai-tools/codex-ai-tooling-installer.md';
     expect(article).toContain('https://github.com/qbit-hub/qbit-ai-toolkit/edit/main/' + sourcePath);
   });
 
