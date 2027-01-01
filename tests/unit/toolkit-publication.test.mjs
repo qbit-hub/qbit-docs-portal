@@ -15,14 +15,24 @@ const internalDocs = [
   'versions.md',
 ];
 
+test('all products import framework-neutral Markdown and assets', () => {
+  for (const [product, source] of Object.entries(sources)) {
+    const translatedLocale = product === 'toolkit' ? 'fa' : 'en';
+    expect(source.docs.every(([path]) => path.startsWith("docs/"))).toBe(true);
+    expect(source.translations.every(([path]) => path.startsWith("docs/i18n/" + translatedLocale + "/"))).toBe(true);
+    expect(source.assets.every(([path]) => path.startsWith("docs/assets/"))).toBe(true);
+  }
+});
 test('the Toolkit source allowlist excludes the nine internal documents and eight translations', () => {
   const {docs, translations} = sources.toolkit;
   expect(docs).toHaveLength(42);
   expect(translations).toHaveLength(42);
+  expect(translations.every(([path]) => path.startsWith('docs/i18n/fa/'))).toBe(true);
+  expect(sources.toolkit.assets.every(([path]) => path.startsWith('docs/assets/'))).toBe(true);
   for (const file of internalDocs) {
     expect(docs.some(([path, output]) => path === 'docs/ai-tooling/' + file || output === 'ai-tooling/' + file)).toBe(false);
     if (file !== 'installer-rollout.md') {
-      const localized = 'website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tooling/' + file;
+      const localized = 'docs/i18n/fa/ai-tooling/' + file;
       expect(translations.some(([path, output]) => path === localized || output === 'ai-tooling/' + file)).toBe(false);
     }
   }

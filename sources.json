@@ -1,213 +1,213 @@
 {
   "console": {
     "repository": "https://github.com/qbit-hub/qbit-console-user-docs.git",
-    "revision": "37beb22bcbb1233193a35359758f6caecb33ca05",
+    "revision": "ade91c4e4d9506acfcf29cb5449fc7329d1ce8ce",
     "defaultLocale": "fa",
     "docs": [
       [
-        "docs/alerts-notifications.md",
+        "docs/consumer-facing/alerts-notifications.md",
         "alerts-notifications.md"
       ],
       [
-        "docs/billing.md",
+        "docs/consumer-facing/billing.md",
         "billing.md"
       ],
       [
-        "docs/coming-soon.md",
+        "docs/consumer-facing/coming-soon.md",
         "coming-soon.md"
       ],
       [
-        "docs/getting-started.md",
+        "docs/consumer-facing/getting-started.md",
         "getting-started.md"
       ],
       [
-        "docs/monitoring.md",
+        "docs/consumer-facing/monitoring.md",
         "monitoring.md"
       ],
       [
-        "docs/remote-operations.md",
+        "docs/consumer-facing/remote-operations.md",
         "remote-operations.md"
       ],
       [
-        "docs/remote-servers.md",
+        "docs/consumer-facing/remote-servers.md",
         "remote-servers.md"
       ],
       [
-        "docs/security.md",
+        "docs/consumer-facing/security.md",
         "security.md"
       ],
       [
-        "docs/settings.md",
+        "docs/consumer-facing/settings.md",
         "settings.md"
       ],
       [
-        "docs/troubleshooting.md",
+        "docs/consumer-facing/troubleshooting.md",
         "troubleshooting.md"
       ],
       [
-        "docs/workload-deployment.md",
+        "docs/consumer-facing/workload-deployment.md",
         "workload-deployment.md"
       ],
       [
-        "docs/workspaces.md",
+        "docs/consumer-facing/workspaces.md",
         "workspaces.md"
       ]
     ],
     "translations": [
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/alerts-notifications.md",
+        "docs/i18n/en/alerts-notifications.md",
         "alerts-notifications.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/billing.md",
+        "docs/i18n/en/billing.md",
         "billing.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/coming-soon.md",
+        "docs/i18n/en/coming-soon.md",
         "coming-soon.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/getting-started.md",
+        "docs/i18n/en/getting-started.md",
         "getting-started.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/monitoring.md",
+        "docs/i18n/en/monitoring.md",
         "monitoring.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/remote-operations.md",
+        "docs/i18n/en/remote-operations.md",
         "remote-operations.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/remote-servers.md",
+        "docs/i18n/en/remote-servers.md",
         "remote-servers.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/security.md",
+        "docs/i18n/en/security.md",
         "security.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/settings.md",
+        "docs/i18n/en/settings.md",
         "settings.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/troubleshooting.md",
+        "docs/i18n/en/troubleshooting.md",
         "troubleshooting.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/workload-deployment.md",
+        "docs/i18n/en/workload-deployment.md",
         "workload-deployment.md"
       ],
       [
-        "i18n/en/docusaurus-plugin-content-docs/current/workspaces.md",
+        "docs/i18n/en/workspaces.md",
         "workspaces.md"
       ]
     ],
     "assets": [
       [
-        "static/favicon.svg",
+        "docs/assets/favicon.svg",
         "favicon.svg"
       ]
     ]
   },
   "cli": {
     "repository": "https://github.com/qbit-hub/qbit-cli.git",
-    "revision": "27db5d37ce4d472920b9d83c90fe3e523dea5692",
+    "revision": "d25f7ccc328e26840997ca083b6240a7727ea4b0",
     "defaultLocale": "fa",
     "docs": [
       [
-        "user-docs/docs/configuration.md",
+        "docs/configuration.md",
         "configuration.md"
       ],
       [
-        "user-docs/docs/dart.md",
+        "docs/dart.md",
         "dart.md"
       ],
       [
-        "user-docs/docs/download-install.md",
+        "docs/download-install.md",
         "download-install.md"
       ],
       [
-        "user-docs/docs/getting-started.md",
+        "docs/getting-started.md",
         "getting-started.md"
       ],
       [
-        "user-docs/docs/javascript.md",
+        "docs/javascript.md",
         "javascript.md"
       ],
       [
-        "user-docs/docs/project-scripts.md",
+        "docs/project-scripts.md",
         "project-scripts.md"
       ],
       [
-        "user-docs/docs/python.md",
+        "docs/python.md",
         "python.md"
       ],
       [
-        "user-docs/docs/system-packages.md",
+        "docs/system-packages.md",
         "system-packages.md"
       ],
       [
-        "user-docs/docs/troubleshooting.md",
+        "docs/troubleshooting.md",
         "troubleshooting.md"
       ],
       [
-        "user-docs/docs/upgrade.md",
+        "docs/upgrade.md",
         "upgrade.md"
       ]
     ],
     "translations": [
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/configuration.md",
+        "docs/i18n/en/configuration.md",
         "configuration.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/dart.md",
+        "docs/i18n/en/dart.md",
         "dart.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/download-install.md",
+        "docs/i18n/en/download-install.md",
         "download-install.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/getting-started.md",
+        "docs/i18n/en/getting-started.md",
         "getting-started.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/javascript.md",
+        "docs/i18n/en/javascript.md",
         "javascript.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/project-scripts.md",
+        "docs/i18n/en/project-scripts.md",
         "project-scripts.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/python.md",
+        "docs/i18n/en/python.md",
         "python.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/system-packages.md",
+        "docs/i18n/en/system-packages.md",
         "system-packages.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/troubleshooting.md",
+        "docs/i18n/en/troubleshooting.md",
         "troubleshooting.md"
       ],
       [
-        "user-docs/i18n/en/docusaurus-plugin-content-docs/current/upgrade.md",
+        "docs/i18n/en/upgrade.md",
         "upgrade.md"
       ]
     ],
     "assets": [
       [
-        "user-docs/static/icon.svg",
+        "docs/assets/icon.svg",
         "icon.svg"
       ]
     ]
   },
   "toolkit": {
     "repository": "https://github.com/qbit-hub/qbit-ai-toolkit.git",
-    "revision": "8a3dbdfa83ad3a3f52e492cb251c1d503fd7bf73",
+    "revision": "43631ef87b4943f00753ab9dea7b59f873e49dc5",
     "defaultLocale": "en",
     "docs": [
       [
@@ -381,193 +381,193 @@
     ],
     "translations": [
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/agents/building-skills.md",
+        "docs/i18n/fa/agents/building-skills.md",
         "agents/building-skills.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/agents/index.md",
+        "docs/i18n/fa/agents/index.md",
         "agents/index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/agents/policies.md",
+        "docs/i18n/fa/agents/policies.md",
         "agents/policies.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/agents/ready-made-skills.md",
+        "docs/i18n/fa/agents/ready-made-skills.md",
         "agents/ready-made-skills.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codex-ai-tooling-installer.md",
+        "docs/i18n/fa/ai-tools/codex-ai-tooling-installer.md",
         "ai-tools/codex-ai-tooling-installer.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codex-chatgpt-web.md",
+        "docs/i18n/fa/ai-tools/codex-chatgpt-web.md",
         "ai-tools/codex-chatgpt-web.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codexpro/index.md",
+        "docs/i18n/fa/ai-tools/codexpro/index.md",
         "ai-tools/codexpro/index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codexpro/linux-setup.md",
+        "docs/i18n/fa/ai-tools/codexpro/linux-setup.md",
         "ai-tools/codexpro/linux-setup.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codexpro/macos-setup.md",
+        "docs/i18n/fa/ai-tools/codexpro/macos-setup.md",
         "ai-tools/codexpro/macos-setup.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/codexpro/windows-setup.md",
+        "docs/i18n/fa/ai-tools/codexpro/windows-setup.md",
         "ai-tools/codexpro/windows-setup.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/index.md",
+        "docs/i18n/fa/ai-tools/index.md",
         "ai-tools/index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/repository-owned-ai-tooling.md",
+        "docs/i18n/fa/ai-tools/repository-owned-ai-tooling.md",
         "ai-tools/repository-owned-ai-tooling.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/reusable-assets.md",
+        "docs/i18n/fa/ai-tools/reusable-assets.md",
         "ai-tools/reusable-assets.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/ai-tools/setup-scripts.md",
+        "docs/i18n/fa/ai-tools/setup-scripts.md",
         "ai-tools/setup-scripts.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/architecture.md",
+        "docs/i18n/fa/architecture.md",
         "architecture.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/asset-contract.md",
+        "docs/i18n/fa/asset-contract.md",
         "asset-contract.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/codex-ai-tooling.md",
+        "docs/i18n/fa/codex-ai-tooling.md",
         "codex-ai-tooling.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/conventions.md",
+        "docs/i18n/fa/conventions.md",
         "conventions.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/engineering/index.md",
+        "docs/i18n/fa/engineering/index.md",
         "engineering/index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/getting-started.md",
+        "docs/i18n/fa/getting-started.md",
         "getting-started.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/index.md",
+        "docs/i18n/fa/index.md",
         "index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/mcp/index.md",
+        "docs/i18n/fa/mcp/index.md",
         "mcp/index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/mcp/security.md",
+        "docs/i18n/fa/mcp/security.md",
         "mcp/security.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/mcp/using-mcp.md",
+        "docs/i18n/fa/mcp/using-mcp.md",
         "mcp/using-mcp.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/api-and-model-controls.md",
+        "docs/i18n/fa/prompt-engineering/api-and-model-controls.md",
         "prompt-engineering/api-and-model-controls.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/clarification-and-verification-loops.md",
+        "docs/i18n/fa/prompt-engineering/clarification-and-verification-loops.md",
         "prompt-engineering/clarification-and-verification-loops.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/code-prompting.md",
+        "docs/i18n/fa/prompt-engineering/code-prompting.md",
         "prompt-engineering/code-prompting.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/context-and-grounding.md",
+        "docs/i18n/fa/prompt-engineering/context-and-grounding.md",
         "prompt-engineering/context-and-grounding.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/evaluation.md",
+        "docs/i18n/fa/prompt-engineering/evaluation.md",
         "prompt-engineering/evaluation.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/exercises.md",
+        "docs/i18n/fa/prompt-engineering/exercises.md",
         "prompt-engineering/exercises.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/fundamentals.md",
+        "docs/i18n/fa/prompt-engineering/fundamentals.md",
         "prompt-engineering/fundamentals.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/glossary-and-references.md",
+        "docs/i18n/fa/prompt-engineering/glossary-and-references.md",
         "prompt-engineering/glossary-and-references.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/index.md",
+        "docs/i18n/fa/prompt-engineering/index.md",
         "prompt-engineering/index.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/multimodal-prompting.md",
+        "docs/i18n/fa/prompt-engineering/multimodal-prompting.md",
         "prompt-engineering/multimodal-prompting.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/patterns.md",
+        "docs/i18n/fa/prompt-engineering/patterns.md",
         "prompt-engineering/patterns.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/prompt-systems-and-orchestration.md",
+        "docs/i18n/fa/prompt-engineering/prompt-systems-and-orchestration.md",
         "prompt-engineering/prompt-systems-and-orchestration.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/reasoning-and-agents.md",
+        "docs/i18n/fa/prompt-engineering/reasoning-and-agents.md",
         "prompt-engineering/reasoning-and-agents.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/security.md",
+        "docs/i18n/fa/prompt-engineering/security.md",
         "prompt-engineering/security.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/templates.md",
+        "docs/i18n/fa/prompt-engineering/templates.md",
         "prompt-engineering/templates.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/prompt-engineering/writing-prompts.md",
+        "docs/i18n/fa/prompt-engineering/writing-prompts.md",
         "prompt-engineering/writing-prompts.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/security.md",
+        "docs/i18n/fa/security.md",
         "security.md"
       ],
       [
-        "website/i18n/fa/docusaurus-plugin-content-docs/current/versioning.md",
+        "docs/i18n/fa/versioning.md",
         "versioning.md"
       ]
     ],
     "assets": [
       [
-        "website/static/img/codex-chatgpt-web/codex-web-model.png",
+        "docs/assets/img/codex-chatgpt-web/codex-web-model.png",
         "img/codex-chatgpt-web/codex-web-model.png"
       ],
       [
-        "website/static/img/codex-chatgpt-web/launcher-setup.png",
+        "docs/assets/img/codex-chatgpt-web/launcher-setup.png",
         "img/codex-chatgpt-web/launcher-setup.png"
       ],
       [
-        "website/static/img/codex-chatgpt-web/model-picker.png",
+        "docs/assets/img/codex-chatgpt-web/model-picker.png",
         "img/codex-chatgpt-web/model-picker.png"
       ],
       [
-        "website/static/img/favicon.ico",
+        "docs/assets/img/favicon.ico",
         "img/favicon.ico"
       ],
       [
-        "website/static/img/qbit-ai-toolkit-logo.svg",
+        "docs/assets/img/qbit-ai-toolkit-logo.svg",
         "img/qbit-ai-toolkit-logo.svg"
       ]
     ]
